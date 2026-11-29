@@ -1,0 +1,28 @@
+/* Shared typography, layout, captions, progress and controls come from style.css.
+   Only media layers and story-specific interactions are added here. */
+.dragon-stage{position:absolute;inset:0;background:var(--ink);overflow:hidden}
+.dragon-frame{position:absolute;width:100%;height:100%;inset:0;object-fit:cover}
+.app[data-story=dragon] .visual>#scene-image,.app[data-story=dragon] .scene-transition{display:none!important}
+.app[data-story=dragon] .progress{cursor:pointer}
+.dragon-volume{position:absolute;left:50%;transform:translateX(-50%);color:var(--paper);font-size:14px;text-shadow:0 1px 3px #000}
+.dragon-volume summary{display:flex;align-items:center;justify-content:center;list-style:none;min-width:44px;min-height:44px;cursor:pointer}
+.dragon-volume summary::-webkit-details-marker{display:none}
+.dragon-volume summary:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.dragon-volume label{position:absolute;bottom:54px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:12px;background:var(--ink);border:1px solid #b6a18480;border-radius:4px;padding:12px}
+.dragon-volume input{width:100px;accent-color:var(--gold)}
+.dragon-note{position:absolute;z-index:1;top:90px;left:24px;right:150px;max-width:calc(100% - 174px);font-size:10px;line-height:1.6;letter-spacing:.06em;color:var(--paper);text-shadow:0 1px 4px #000;pointer-events:none}
+.dragon-choice{position:absolute;z-index:4;left:28px;right:28px;bottom:calc(180px + var(--safe-bottom));max-width:420px;margin:auto;padding:24px;background:var(--ink);border:1px solid #b6a18480;border-radius:4px}
+.dragon-choice p{font-size:14px;line-height:1.8}.dragon-choice .primary{margin-top:12px}
+.dragon-error{position:absolute;z-index:5;top:115px;left:28px;right:28px;background:var(--ink);padding:12px;font-size:12px;border:1px solid #b6a18480;border-radius:4px;max-width:420px;margin:auto}
+.dragon-error button{color:var(--paper);background:none;border:1px solid #b6a18480;border-radius:4px;padding:8px;min-height:44px;margin:6px 8px 0 0}
+.dragon-end-actions{display:grid;gap:12px;margin-bottom:16px}
+.dragon-facts{max-width:580px}.dragon-facts h3{font-size:16px;margin:25px 0 12px}.dragon-facts p{line-height:1.8;font-size:14px}.dragon-facts a{color:var(--gold)}
+@container phone (max-height:500px) and (aspect-ratio > 1){.dragon-note{top:65px}.dragon-choice{bottom:150px;padding:12px}.dragon-choice p{margin:0}.dragon-choice .primary{margin-top:5px}}
+@container phone (min-width:600px){.dragon-note{max-width:340px}}
+
+.app[data-story=hongwu] .visual>#scene-image{display:none!important}
+.app[data-story=hongwu] .progress{cursor:pointer}
+
+/* Keep the slim progress line, with a larger invisible touch target. */
+.app[data-story] .progress{position:relative;overflow:visible}
+.app[data-story] .progress::before{content:"";position:absolute;inset:-15px 0}

@@ -1,0 +1,902 @@
+{
+  "version": 1,
+  "id": "hongwu",
+  "title": {
+    "zh": "洪武执壶",
+    "en": "The Hongwu Ewer"
+  },
+  "assets": {
+    "object": {
+      "type": "image",
+      "src": "assets/scene-1.webp"
+    },
+    "scene-1": {
+      "type": "image",
+      "src": "assets/scene-1.webp"
+    },
+    "scene-2": {
+      "type": "image",
+      "src": "assets/scene-2.webp"
+    },
+    "scene-3": {
+      "type": "image",
+      "src": "assets/scene-3-20261020.png"
+    },
+    "scene-4": {
+      "type": "image",
+      "src": "assets/scene-4.webp"
+    },
+    "scene-5-1": {
+      "type": "image",
+      "src": "assets/scene-5-1.webp"
+    },
+    "scene-5-2": {
+      "type": "image",
+      "src": "assets/scene-5-2.webp"
+    },
+    "mix-s1": {
+      "type": "audio",
+      "src": "assets/playback/hongwu-s1-75aea0f4e3a3.mp3",
+      "duration": 64.077562
+    },
+    "mix-s2": {
+      "type": "audio",
+      "src": "assets/playback/hongwu-s2-4184bbfd41b2.mp3",
+      "duration": 43.019813
+    },
+    "mix-s3": {
+      "type": "audio",
+      "src": "assets/playback/hongwu-s3-a2b0fb6c83af.mp3",
+      "duration": 112.780625
+    },
+    "mix-s4": {
+      "type": "audio",
+      "src": "assets/playback/hongwu-s4-1185b055b1fa.mp3",
+      "duration": 64.654125
+    },
+    "mix-s5": {
+      "type": "audio",
+      "src": "assets/playback/hongwu-s5-c47cd47f22ab.mp3",
+      "duration": 70.826562
+    },
+    "mix-s6": {
+      "type": "audio",
+      "src": "assets/playback/hongwu-s6-de21e2925d8a.mp3",
+      "duration": 21.141
+    }
+  },
+  "intro": {
+    "asset": "object",
+    "position": "50% 50%",
+    "fit": "cover",
+    "transition": 0
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "title": {
+        "zh": "场景一",
+        "en": "Scene 1"
+      },
+      "duration": 64.077562,
+      "voice": {
+        "asset": "mix-s1",
+        "in": 0,
+        "out": 64.077562,
+        "gain": 1.0,
+        "pan": 0,
+        "fadeIn": 0,
+        "fadeOut": 0
+      },
+      "cues": [
+        {
+          "id": "s1-c01",
+          "zh": "第一次在六百多年前的明宫看见这把执壶，",
+          "en": "When I first saw this ewer in the Ming palace, more than six hundred years before my time,",
+          "start": 0.78,
+          "end": 6.26
+        },
+        {
+          "id": "s1-c02",
+          "zh": "我没有停留太久。",
+          "en": "I did not linger.",
+          "start": 6.6,
+          "end": 7.78
+        },
+        {
+          "id": "s1-c03",
+          "zh": "白色的瓷胎，红色的莲花，细长的壶嘴。",
+          "en": "White porcelain, red lotuses, a long, slender spout.",
+          "start": 8.9,
+          "end": 13.88
+        },
+        {
+          "id": "s1-c04",
+          "zh": "花纹的边缘并不处处清楚，",
+          "en": "The edges of the pattern were not sharp everywhere.",
+          "start": 14.44,
+          "end": 16.62
+        },
+        {
+          "id": "s1-c05",
+          "zh": "有些地方，红色浓淡不一。",
+          "en": "In places, the red was uneven.",
+          "start": 17.2,
+          "end": 19.34
+        },
+        {
+          "id": "s1-c06",
+          "zh": "我见过机器做出的、零误差的东西。",
+          "en": "I had seen things made by machines, without a single deviation.",
+          "start": 20.68,
+          "end": 25.26
+        },
+        {
+          "id": "s1-c07",
+          "zh": "隔着六百多年的时间，我很轻易地就替它下了判断：",
+          "en": "From more than six hundred years away, I had been so quick to judge it:",
+          "start": 25.98,
+          "end": 30.34
+        },
+        {
+          "id": "s1-c08",
+          "zh": "好看，但也没有那么好。",
+          "en": "beautiful, but not all that remarkable.",
+          "start": 31.62,
+          "end": 34.78
+        },
+        {
+          "id": "s1-c09",
+          "zh": "第一次学着执壶斟酒时，我看着壶身上红色的花。",
+          "en": "When I first learnt to pour wine with it, I studied the red flowers on its body.",
+          "start": 37.39,
+          "end": 41.79
+        },
+        {
+          "id": "s1-c10",
+          "zh": "我所知道的化学知识告诉我，它们的颜色来自铜。",
+          "en": "What chemistry I knew told me that their colour came from copper.",
+          "start": 42.69,
+          "end": 45.81
+        },
+        {
+          "id": "s1-c11",
+          "zh": "在高温的窑里，要让铜烧出合适的红，",
+          "en": "In the heat of the kiln, coaxing the right red from copper",
+          "start": 46.47,
+          "end": 49.89
+        },
+        {
+          "id": "s1-c12",
+          "zh": "需要精准掌控温度。",
+          "en": "meant controlling the temperature precisely.",
+          "start": 49.89,
+          "end": 52.53
+        },
+        {
+          "id": "s1-c13",
+          "zh": "可我的“知道”，到这里就结束了。",
+          "en": "But that was where my “knowing” ended.",
+          "start": 53.43,
+          "end": 56.29
+        },
+        {
+          "id": "s1-c14",
+          "zh": "至于窑前，我不知道该添多少柴，",
+          "en": "Standing before the kiln, I would not have known how much wood to add,",
+          "start": 56.87,
+          "end": 60.33
+        },
+        {
+          "id": "s1-c15",
+          "zh": "不知道什么时候该等等，什么时候再等就迟了。",
+          "en": "when to wait, or when waiting any longer would be too late.",
+          "start": 60.33,
+          "end": 63.87
+        }
+      ],
+      "shots": [
+        {
+          "id": "s1-shot1",
+          "asset": "scene-1",
+          "start": 0,
+          "end": 64.077562,
+          "in": 0,
+          "out": 64.077562,
+          "position": "50% 50%",
+          "fit": "cover",
+          "transition": 5,
+          "loop": false,
+          "art": false
+        }
+      ],
+      "sounds": [],
+      "soundCaptions": []
+    },
+    {
+      "id": "s2",
+      "title": {
+        "zh": "场景二",
+        "en": "Scene 2"
+      },
+      "duration": 43.019813,
+      "voice": {
+        "asset": "mix-s2",
+        "in": 0,
+        "out": 43.019813,
+        "gain": 1.0,
+        "pan": 0,
+        "fadeIn": 0,
+        "fadeOut": 0
+      },
+      "cues": [
+        {
+          "id": "s2-c01",
+          "zh": "但教我斟酒的姑娘，没有时间想这些。",
+          "en": "But the girl teaching me to pour wine had no time for such thoughts.",
+          "start": 0.82,
+          "end": 4.28
+        },
+        {
+          "id": "s2-c02",
+          "zh": "她托了一下我的手肘：“这样。”",
+          "en": "She supported my elbow for a moment. “Like this.”",
+          "start": 5.3,
+          "end": 9.82
+        },
+        {
+          "id": "s2-c03",
+          "zh": "她扶着我，把壶缓缓倾下去，又收回来。",
+          "en": "Guiding my hands, she slowly tipped the ewer, then brought it upright again.",
+          "start": 11.02,
+          "end": 17.58
+        },
+        {
+          "id": "s2-c04",
+          "zh": "细长的壶嘴在空中划过一个克制的弧线。",
+          "en": "Its slender spout traced a restrained arc through the air.",
+          "start": 19.6,
+          "end": 23.36
+        },
+        {
+          "id": "s2-c05",
+          "zh": "我照着做了一遍，觉得不难。",
+          "en": "I tried it myself. It did not seem difficult.",
+          "start": 23.82,
+          "end": 27.34
+        },
+        {
+          "id": "s2-c06",
+          "zh": "她还没有松开手：“再慢些。”",
+          "en": "She had not yet let go. “Slower.”",
+          "start": 29.5,
+          "end": 33.32
+        },
+        {
+          "id": "s2-c07",
+          "zh": "倒一杯酒而已…",
+          "en": "It was only pouring a cup of wine…",
+          "start": 34.58,
+          "end": 36.68
+        },
+        {
+          "id": "s2-c08",
+          "zh": "我斜着眼瞄她一眼，却看见了她麻木的神情。",
+          "en": "I glanced sideways at her, only to see the numbness in her expression.",
+          "start": 37.76,
+          "end": 42.8
+        }
+      ],
+      "shots": [
+        {
+          "id": "s2-shot1",
+          "asset": "scene-2",
+          "start": 0,
+          "end": 43.019813,
+          "in": 0,
+          "out": 43.019813,
+          "position": "50% 50%",
+          "fit": "cover",
+          "transition": 5,
+          "loop": false,
+          "art": false
+        }
+      ],
+      "sounds": [],
+      "soundCaptions": []
+    },
+    {
+      "id": "s3",
+      "title": {
+        "zh": "场景三",
+        "en": "Scene 3"
+      },
+      "duration": 112.780625,
+      "voice": {
+        "asset": "mix-s3",
+        "in": 0,
+        "out": 112.780625,
+        "gain": 1.0,
+        "pan": 0,
+        "fadeIn": 0,
+        "fadeOut": 0
+      },
+      "cues": [
+        {
+          "id": "s3-c01",
+          "zh": "真正轮到我端着它时，我才发现，",
+          "en": "Only when it was my turn to hold it did I realise:",
+          "start": 1.3,
+          "end": 3.94
+        },
+        {
+          "id": "s3-c02",
+          "zh": "空壶和盛了酒的壶，不是一样重的。",
+          "en": "an empty ewer and one full of wine do not weigh the same.",
+          "start": 3.94,
+          "end": 7.66
+        },
+        {
+          "id": "s3-c03",
+          "zh": "那是我来到这里第一次参与到那样盛大、严肃的典礼。",
+          "en": "Since arriving here, I had never taken part in so grand and solemn a ceremony.",
+          "start": 9.06,
+          "end": 14.24
+        },
+        {
+          "id": "s3-c04",
+          "zh": "我站在一位身着华服的皇妃身旁，",
+          "en": "I stood beside an imperial consort in sumptuous robes.",
+          "start": 14.84,
+          "end": 19.76
+        },
+        {
+          "id": "s3-c05",
+          "zh": "抬手，倒酒。",
+          "en": "I raised my hands and poured.",
+          "start": 20.32,
+          "end": 22.2
+        },
+        {
+          "id": "s3-c06",
+          "zh": "衣料摩擦的声音忽然很清楚。",
+          "en": "Suddenly, the rustle of fabric sounded so distinct.",
+          "start": 24.18,
+          "end": 27.28
+        },
+        {
+          "id": "s3-c07",
+          "zh": "我听见自己的呼吸，怕它太响，又不敢真的屏住。",
+          "en": "I could hear myself breathing, afraid it was too loud, yet afraid to hold my breath.",
+          "start": 27.28,
+          "end": 33.92
+        },
+        {
+          "id": "s3-c08",
+          "zh": "离我不远处，就那个时代的权利的最终归属——",
+          "en": "Not far from me was the man in whom all the power of that age resided—",
+          "start": 35.42,
+          "end": 39.84
+        },
+        {
+          "id": "s3-c09",
+          "zh": "那时的皇帝。",
+          "en": "the emperor himself.",
+          "start": 40.56,
+          "end": 41.84
+        },
+        {
+          "id": "s3-c10",
+          "zh": "我的余光可以看到那个明黄的身影，",
+          "en": "At the edge of my vision, I could see his figure in imperial yellow.",
+          "start": 41.84,
+          "end": 46.2
+        },
+        {
+          "id": "s3-c11",
+          "zh": "但始终都未曾侧头朝他看一眼。",
+          "en": "But I never once turned my head to look at him.",
+          "start": 47.06,
+          "end": 49.6
+        },
+        {
+          "id": "s3-c12",
+          "zh": "…壶柄抵着手指，一开始只是有些硌，",
+          "en": "…The handle pressed against my fingers. At first, it only dug in a little.",
+          "start": 49.6,
+          "end": 56.12
+        },
+        {
+          "id": "s3-c13",
+          "zh": "过了一会儿，那一点疼便越来越分明。",
+          "en": "After a while, that small ache grew harder and harder to ignore.",
+          "start": 56.56,
+          "end": 59.78
+        },
+        {
+          "id": "s3-c14",
+          "zh": "我想换个位置握，可我想起那个教我的姑娘，",
+          "en": "I wanted to shift my grip, but I remembered the girl who had taught me.",
+          "start": 59.78,
+          "end": 65.58
+        },
+        {
+          "id": "s3-c15",
+          "zh": "我不知道我这动一动手指的小动作是否会被席上的人发现，",
+          "en": "Would someone at the table notice even that tiny movement of my fingers?",
+          "start": 66.14,
+          "end": 70.08
+        },
+        {
+          "id": "s3-c16",
+          "zh": "会产生什么后果。",
+          "en": "What might happen if they did?",
+          "start": 70.08,
+          "end": 72.22
+        },
+        {
+          "id": "s3-c17",
+          "zh": "原来，人是可以连挪一下手指，都要先想一想的。",
+          "en": "So it was possible to have to think twice before even moving a finger.",
+          "start": 73.02,
+          "end": 76.76
+        },
+        {
+          "id": "s3-c18",
+          "zh": "酒过三巡，我的手开始出汗。",
+          "en": "After three rounds of wine, my hands began to sweat.",
+          "start": 78.62,
+          "end": 82.14
+        },
+        {
+          "id": "s3-c19",
+          "zh": "越怕滑，握得越紧；",
+          "en": "The more I feared it would slip, the tighter I held on;",
+          "start": 82.54,
+          "end": 86.12
+        },
+        {
+          "id": "s3-c20",
+          "zh": "握得越紧，手腕就越僵。",
+          "en": "the tighter I held on, the stiffer my wrist became.",
+          "start": 86.46,
+          "end": 90.12
+        },
+        {
+          "id": "s3-c21",
+          "zh": "壶身稍稍一倾，我看见那朵红莲跟着转了过来。",
+          "en": "The ewer tilted a little. I watched the red lotus turn with it.",
+          "start": 91.22,
+          "end": 95.32
+        },
+        {
+          "id": "s3-c22",
+          "zh": "一滴酒挂在壶嘴上。",
+          "en": "A drop of wine clung to the spout.",
+          "start": 95.32,
+          "end": 97.96
+        },
+        {
+          "id": "s3-c23",
+          "zh": "我盯着它。",
+          "en": "I stared at it.",
+          "start": 97.96,
+          "end": 100.42
+        },
+        {
+          "id": "s3-c24",
+          "zh": "那滴酒落进了杯里，激起一小朵涟漪。",
+          "en": "It fell into the cup, stirring a tiny ripple.",
+          "start": 100.78,
+          "end": 104.42
+        },
+        {
+          "id": "s3-c25",
+          "zh": "没有洒出来。",
+          "en": "Nothing spilled.",
+          "start": 105.64,
+          "end": 106.68
+        },
+        {
+          "id": "s3-c26",
+          "zh": "也没有人抬头看我。",
+          "en": "No one even looked up at me.",
+          "start": 106.68,
+          "end": 108.62
+        },
+        {
+          "id": "s3-c27",
+          "zh": "但我只觉得无比后怕。",
+          "en": "Yet all I could feel was terror at what might have happened.",
+          "start": 108.62,
+          "end": 112.52
+        }
+      ],
+      "shots": [
+        {
+          "id": "s3-shot1",
+          "asset": "scene-3",
+          "start": 0,
+          "end": 112.780625,
+          "in": 0,
+          "out": 112.780625,
+          "position": "22% 50%",
+          "fit": "cover",
+          "transition": 5,
+          "loop": false,
+          "art": false
+        }
+      ],
+      "sounds": [],
+      "soundCaptions": []
+    },
+    {
+      "id": "s4",
+      "title": {
+        "zh": "场景四",
+        "en": "Scene 4"
+      },
+      "duration": 64.654125,
+      "voice": {
+        "asset": "mix-s4",
+        "in": 0,
+        "out": 64.654125,
+        "gain": 1.0,
+        "pan": 0,
+        "fadeIn": 0,
+        "fadeOut": 0
+      },
+      "cues": [
+        {
+          "id": "s4-c01",
+          "zh": "退下时，我的手腕已然僵硬。",
+          "en": "By the time I withdrew, my wrist had gone stiff.",
+          "start": 1.26,
+          "end": 4.58
+        },
+        {
+          "id": "s4-c02",
+          "zh": "教我的姑娘接过执壶，先把它放稳，",
+          "en": "The girl who had taught me took the ewer and set it down securely.",
+          "start": 5.12,
+          "end": 9.5
+        },
+        {
+          "id": "s4-c03",
+          "zh": "才轻轻碰了碰我的手。",
+          "en": "Only then did she gently touch my hand.",
+          "start": 10.1,
+          "end": 12.48
+        },
+        {
+          "id": "s4-c04",
+          "zh": "“怎么这么多汗？”",
+          "en": "“Why are your hands so sweaty?”",
+          "start": 13.12,
+          "end": 14.94
+        },
+        {
+          "id": "s4-c05",
+          "zh": "我看向她，只觉得我和她面对面站着，这样近，",
+          "en": "I looked at her. We were standing face to face, so close,",
+          "start": 15.74,
+          "end": 20.68
+        },
+        {
+          "id": "s4-c06",
+          "zh": "却又隔着六百年的鸿沟。",
+          "en": "yet six hundred years lay between us.",
+          "start": 21.64,
+          "end": 24.8
+        },
+        {
+          "id": "s4-c07",
+          "zh": "我的鼻子酸了，我感到很委屈很委屈。",
+          "en": "Tears stung my eyes. It all felt so deeply, painfully unfair.",
+          "start": 26.16,
+          "end": 31.26
+        },
+        {
+          "id": "s4-c08",
+          "zh": "我问她：“你从前会手抖吗？”",
+          "en": "I asked her, “Did your hands ever shake, before?”",
+          "start": 31.26,
+          "end": 37.24
+        },
+        {
+          "id": "s4-c09",
+          "zh": "她把壶嘴上残留的酒擦干净，",
+          "en": "She wiped the last of the wine from the spout.",
+          "start": 38.1,
+          "end": 40.66
+        },
+        {
+          "id": "s4-c10",
+          "zh": "过了一会儿才说：“以后就好了。”",
+          "en": "After a moment, she said, “It gets better.”",
+          "start": 41.28,
+          "end": 45.2
+        },
+        {
+          "id": "s4-c11",
+          "zh": "我却忽然不敢深想，“好了”究竟是什么意思。",
+          "en": "Suddenly, I was afraid to ask myself what “better” really meant.",
+          "start": 45.68,
+          "end": 49.82
+        },
+        {
+          "id": "s4-c12",
+          "zh": "是端茶斟酒不再生疏，",
+          "en": "Would I simply become practised at serving tea and pouring wine?",
+          "start": 50.4,
+          "end": 53.96
+        },
+        {
+          "id": "s4-c13",
+          "zh": "还是我的思想不再是异类，",
+          "en": "Or would the way I thought no longer mark me as an outsider?",
+          "start": 54.44,
+          "end": 57.94
+        },
+        {
+          "id": "s4-c14",
+          "zh": "那时候我是否还能“旁观”这个时代？",
+          "en": "Would I still be able to remain an “observer” of this age?",
+          "start": 58.82,
+          "end": 64.48
+        }
+      ],
+      "shots": [
+        {
+          "id": "s4-shot1",
+          "asset": "scene-4",
+          "start": 0,
+          "end": 64.654125,
+          "in": 0,
+          "out": 64.654125,
+          "position": "50% 50%",
+          "fit": "cover",
+          "transition": 5,
+          "loop": false,
+          "art": false
+        }
+      ],
+      "sounds": [],
+      "soundCaptions": []
+    },
+    {
+      "id": "s5",
+      "title": {
+        "zh": "场景五",
+        "en": "Scene 5"
+      },
+      "duration": 70.826562,
+      "voice": {
+        "asset": "mix-s5",
+        "in": 0,
+        "out": 70.826562,
+        "gain": 1.0,
+        "pan": 0,
+        "fadeIn": 0,
+        "fadeOut": 0
+      },
+      "cues": [
+        {
+          "id": "s5-c01",
+          "zh": "夜里，我摊开手，借着一点光看掌心。",
+          "en": "That night, I opened my hand and examined my palm in the faint light.",
+          "start": 1.26,
+          "end": 6.84
+        },
+        {
+          "id": "s5-c02",
+          "zh": "壶柄压过的地方还有浅浅的红痕，",
+          "en": "Faint red marks remained where the handle had pressed.",
+          "start": 7.56,
+          "end": 10.76
+        },
+        {
+          "id": "s5-c03",
+          "zh": "已经不怎么疼了。",
+          "en": "They barely hurt anymore.",
+          "start": 11.06,
+          "end": 12.38
+        },
+        {
+          "id": "s5-c04",
+          "zh": "我仍然记得自己从哪里来。",
+          "en": "I still remembered where I came from.",
+          "start": 13.44,
+          "end": 15.74
+        },
+        {
+          "id": "s5-c05",
+          "zh": "记得一个人不该因为倒不好一杯酒，就这样恐惧。",
+          "en": "I remembered that no one should feel such fear over failing to pour a cup of wine.",
+          "start": 16.38,
+          "end": 22.04
+        },
+        {
+          "id": "s5-c06",
+          "zh": "记得低头并不意味服从，沉默也不意味顺从。",
+          "en": "That lowering your head need not mean obedience, nor silence submission.",
+          "start": 22.66,
+          "end": 27
+        },
+        {
+          "id": "s5-c07",
+          "zh": "可今天，席间有人忽然停了筷子时，",
+          "en": "Yet today, when someone at the table suddenly laid down their chopsticks,",
+          "start": 27.76,
+          "end": 32.08
+        },
+        {
+          "id": "s5-c08",
+          "zh": "我还是立刻低下了头。",
+          "en": "I had lowered my head at once.",
+          "start": 32.82,
+          "end": 34.94
+        },
+        {
+          "id": "s5-c09",
+          "zh": "没有人提醒我。甚至没有来得及想，",
+          "en": "No one had prompted me. There had not even been time to think.",
+          "start": 35.88,
+          "end": 39.66
+        },
+        {
+          "id": "s5-c10",
+          "zh": "那是身体的本能求生反应。",
+          "en": "It was my body’s instinct to survive.",
+          "start": 40.4,
+          "end": 42.44
+        },
+        {
+          "id": "s5-c11",
+          "zh": "我第一次认真地想起，被我代替的那个姑娘。",
+          "en": "For the first time, I truly thought about the girl whose place I had taken.",
+          "start": 43.8,
+          "end": 48.26
+        },
+        {
+          "id": "s5-c12",
+          "zh": "从前，我只把她当成一个身份——",
+          "en": "Before, she had been nothing more to me than an identity—",
+          "start": 48.76,
+          "end": 52.14
+        },
+        {
+          "id": "s5-c13",
+          "zh": "一个让我能够走进这里、看见这些器物的身份。",
+          "en": "one that let me enter this world and see these objects.",
+          "start": 52.28,
+          "end": 54.96
+        },
+        {
+          "id": "s5-c14",
+          "zh": "现在我想我能真正与她共情了，",
+          "en": "Now, I think I could truly understand how she felt.",
+          "start": 55.84,
+          "end": 59.58
+        },
+        {
+          "id": "s5-c15",
+          "zh": "我这几天的经历——这个宫殿的森严，这个朝代的尊卑，",
+          "en": "These past few days—the palace’s severity, the rigid hierarchies of this age—",
+          "start": 60.32,
+          "end": 64.6
+        },
+        {
+          "id": "s5-c16",
+          "zh": "所有实实在在的一切让我无法再保持初来时的高傲和体面。",
+          "en": "all of it was too real for me to keep the pride and composure I had arrived with.",
+          "start": 65.36,
+          "end": 70.68
+        }
+      ],
+      "shots": [
+        {
+          "id": "s5-shot1",
+          "asset": "scene-5-1",
+          "start": 0,
+          "end": 43.8,
+          "in": 0,
+          "out": 43.8,
+          "position": "50% 50%",
+          "fit": "cover",
+          "transition": 5,
+          "loop": false,
+          "art": false
+        },
+        {
+          "id": "s5-shot2",
+          "asset": "scene-5-2",
+          "start": 43.8,
+          "end": 70.826562,
+          "in": 0,
+          "out": 27.026562,
+          "position": "50% 50%",
+          "fit": "cover",
+          "transition": 5,
+          "loop": false,
+          "art": false
+        }
+      ],
+      "sounds": [],
+      "soundCaptions": []
+    },
+    {
+      "id": "s6",
+      "title": {
+        "zh": "场景六",
+        "en": "Scene 6"
+      },
+      "duration": 21.141,
+      "voice": {
+        "asset": "mix-s6",
+        "in": 0,
+        "out": 21.141,
+        "gain": 1.0,
+        "pan": 0,
+        "fadeIn": 0,
+        "fadeOut": 0
+      },
+      "cues": [
+        {
+          "id": "s6-c01",
+          "zh": "第二天，我又看见了那把执壶。",
+          "en": "The next day, I saw the ewer again.",
+          "start": 1.3,
+          "end": 4.26
+        },
+        {
+          "id": "s6-c02",
+          "zh": "红莲仍然开在原来的地方，花茎弯转。",
+          "en": "The red lotus still bloomed in the same place, its stem curving.",
+          "start": 5.08,
+          "end": 8.6
+        },
+        {
+          "id": "s6-c03",
+          "zh": "我却无法再以审视工艺品的眼光评判它，",
+          "en": "But I could no longer judge it as a piece of craftsmanship.",
+          "start": 9.08,
+          "end": 12.5
+        },
+        {
+          "id": "s6-c04",
+          "zh": "那一刻我感到恐惧，我看着它，",
+          "en": "In that moment, looking at it, I felt afraid.",
+          "start": 12.92,
+          "end": 16.9
+        },
+        {
+          "id": "s6-c05",
+          "zh": "只觉得它是侵蚀我思想的钝刀。",
+          "en": "It seemed a dull blade, slowly wearing away at my mind.",
+          "start": 17.74,
+          "end": 21.02
+        }
+      ],
+      "shots": [
+        {
+          "id": "s6-shot1",
+          "asset": "scene-1",
+          "start": 0,
+          "end": 21.141,
+          "in": 0,
+          "out": 21.141,
+          "position": "50% 50%",
+          "fit": "cover",
+          "transition": 5,
+          "loop": false,
+          "art": false
+        }
+      ],
+      "sounds": [],
+      "soundCaptions": []
+    }
+  ],
+  "notes": [],
+  "facts": []
+}

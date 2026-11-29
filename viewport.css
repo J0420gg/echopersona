@@ -1,0 +1,13 @@
+/* Fixed 390 × 693⅓ composition. Window changes only scale the whole phone. */
+:root{--phone-width:390px;--phone-height:693.3333333333px;--phone-scale:1;--phone-left:0px;--phone-top:0px;--safe-top:0px;--safe-bottom:0px}
+html,body{height:100%;min-height:0;overflow:hidden}
+body{display:grid;place-items:center;padding:0;background:#080e0c}
+.phone-viewport{position:relative;width:calc(var(--phone-width)*var(--phone-scale));height:calc(var(--phone-height)*var(--phone-scale));flex-shrink:0}
+.phone-stage{position:absolute;inset:0 auto auto 0;width:var(--phone-width);height:var(--phone-height);transform:scale(var(--phone-scale));transform-origin:top left;container:phone / size}
+.app,.app[data-guide=true]{width:100%;height:100%;min-width:0;min-height:0;max-width:none;max-height:none;margin:0;border-radius:0;box-shadow:none}
+.ending{max-height:calc(var(--phone-height) - 100px)}
+/* Native modal drawers stay in the same phone frame, including their text. */
+.story-drawer{left:calc(var(--phone-left) + var(--phone-width)*.06*var(--phone-scale));top:var(--phone-top);right:auto;bottom:auto;margin:0;width:calc(var(--phone-width)*.94);height:var(--phone-height);max-width:none;max-height:none;transform:scale(var(--phone-scale));transform-origin:top left}
+.story-drawer[open]{animation-name:phone-drawer-in}
+@keyframes phone-drawer-in{from{opacity:0}to{opacity:1}}
+

@@ -1,0 +1,1139 @@
+{
+  "version": 1,
+  "id": "dragon",
+  "title": {
+    "zh": "琉璃 · 寻常的一天",
+    "en": "Glaze · An ordinary day"
+  },
+  "assets": {
+    "object": {
+      "src": "assets/dragon/object.webp",
+      "type": "image"
+    },
+    "roof": {
+      "src": "assets/dragon/roof.webp",
+      "type": "image"
+    },
+    "roof-glaze": {
+      "src": "assets/dragon/roof-glaze.webp",
+      "type": "image"
+    },
+    "glass-wide": {
+      "src": "assets/dragon/glass-wide.webp",
+      "type": "image"
+    },
+    "glass": {
+      "src": "assets/dragon/glass.webp",
+      "type": "image"
+    },
+    "scribe": {
+      "src": "assets/dragon/scribe.webp",
+      "type": "image"
+    },
+    "scribe-close": {
+      "src": "assets/dragon/scribe-close.webp",
+      "type": "image"
+    },
+    "pagoda-front": {
+      "src": "assets/dragon/pagoda-front.webp",
+      "type": "image"
+    },
+    "pagoda": {
+      "src": "assets/dragon/pagoda.webp",
+      "type": "image"
+    },
+    "people": {
+      "src": "assets/dragon/people.webp",
+      "type": "image"
+    },
+    "people-2": {
+      "src": "assets/dragon/people-2.webp",
+      "type": "image"
+    },
+    "retreat": {
+      "src": "assets/playback/retreat-mobile-20261021.mp4",
+      "type": "video",
+      "poster": "assets/dragon/retreat-poster.jpg",
+      "duration": 10.333
+    },
+    "glaze-loop": {
+      "src": "assets/playback/glaze-loop-mobile-20261021.mp4",
+      "type": "video",
+      "poster": "assets/dragon/glaze-loop-poster.jpg",
+      "duration": 5.167
+    },
+    "temple": {
+      "src": "assets/playback/temple-mobile-20261021.mp4",
+      "type": "video",
+      "poster": "assets/dragon/temple-poster.jpg",
+      "duration": 12.8
+    },
+    "candle-wall": {
+      "src": "assets/dragon/candle-wall.webp",
+      "type": "image"
+    },
+    "mix-s1": {
+      "type": "audio",
+      "src": "assets/playback/dragon-s1-83b806e7c30e.mp3",
+      "duration": 103.623
+    },
+    "mix-memory": {
+      "type": "audio",
+      "src": "assets/playback/dragon-memory-54032a69a9df.mp3",
+      "duration": 101.635
+    },
+    "mix-s3": {
+      "type": "audio",
+      "src": "assets/playback/dragon-s3-e0b21d32efba.mp3",
+      "duration": 173.095
+    },
+    "mix-s4": {
+      "type": "audio",
+      "src": "assets/playback/dragon-s4-1a35962db51a.mp3",
+      "duration": 92.081
+    },
+    "mix-s5": {
+      "type": "audio",
+      "src": "assets/playback/dragon-s5-ba258e40f8cd.mp3",
+      "duration": 77.388
+    }
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "title": {
+        "zh": "场景一",
+        "en": "Scene 1"
+      },
+      "duration": 103.623,
+      "voice": {
+        "asset": "mix-s1",
+        "in": 0,
+        "out": 103.623,
+        "gain": 1.0,
+        "pan": 0,
+        "fadeIn": 0,
+        "fadeOut": 0
+      },
+      "cues": [
+        {
+          "id": "s1-c01",
+          "zh": "你别看它现在像一面屏风。",
+          "en": "I know it looks a bit like a folding screen now.",
+          "start": 0,
+          "end": 3.52
+        },
+        {
+          "id": "s1-c02",
+          "zh": "二十块构件，排成四行。龙身起伏，花枝缠绕，蓝色和黄色的釉，到今天还留着光泽。",
+          "en": "Twenty pieces, arranged in four rows. Dragons twisting, flowers curling around them. The blue and yellow glaze still catches the light, even now.",
+          "start": 4,
+          "end": 15.44
+        },
+        {
+          "id": "s1-c03",
+          "zh": "可它原来，不在这么低的地方。",
+          "en": "But these pieces were never meant to be down here.",
+          "start": 16.26,
+          "end": 18.759999999999998
+        },
+        {
+          "id": "s1-c04",
+          "zh": "这些构件来自中国山西，曾经装饰在明代寺庙建筑的屋脊上。到了二十世纪初，才被重新组合成今天这样的模样。",
+          "en": "They came from Shanxi, in China, and once adorned the roof ridges of a temple during the Ming dynasty. It was only in the early twentieth century that they were rearranged into the form you see today.",
+          "start": 19.26,
+          "end": 35.82
+        },
+        {
+          "id": "s1-c05",
+          "zh": "它们这样规规矩矩，一排一排。",
+          "en": "…Here they are, all neatly arranged. Row after row.",
+          "start": 36.08,
+          "end": 40.76
+        },
+        {
+          "id": "s1-c06",
+          "zh": "有时我觉得，它们像被肢解的历史残骸，如标本一样整齐规矩。",
+          "en": "…Sometimes, they look to me like the remains of a history taken apart. Laid out as neatly as specimens.",
+          "start": 41.12,
+          "end": 48.9
+        },
+        {
+          "id": "s1-c07",
+          "zh": "你现在能靠得很近，看清每一道花纹、每一条接缝。",
+          "en": "You can get so close now. See every carved pattern, every join.",
+          "start": 50.06,
+          "end": 55.6
+        },
+        {
+          "id": "s1-c08",
+          "zh": "可你们无法想象它们所在的那座寺庙，檐下住过的人，每天来往的人……无法看着它想象曾经那些人们真实的生活。",
+          "en": "But standing here, how could you picture the temple they belonged to? The people who lived beneath its eaves, the people who passed through each day… How could these pieces alone show you what their lives were really like?",
+          "start": 56.68,
+          "end": 72.36000000000001
+        },
+        {
+          "id": "s1-c09",
+          "zh": "要是告诉当时的人，几百年后，会有人专程隔着半个世界来看这几块屋脊上的琉璃……",
+          "en": "Imagine telling those people that, centuries later, someone would travel halfway across the world just to see a few glazed ornaments from their roof…",
+          "start": 73.3,
+          "end": 82.86000000000001
+        },
+        {
+          "id": "s1-c10",
+          "zh": "他们大概先要很疑惑地问一句：屋顶有什么好看的？",
+          "en": "They would probably ask, completely baffled, “What’s so special about a roof?”",
+          "start": 83.54,
+          "end": 89.60000000000001
+        },
+        {
+          "id": "s1-c11",
+          "zh": "也不能怪他们。有些东西，每天都在眼前，人就不觉得稀奇了。",
+          "en": "You can hardly blame them. When something is right in front of you every day, you stop noticing how extraordinary it is.",
+          "start": 90.28,
+          "end": 98.26
+        },
+        {
+          "id": "s1-c12",
+          "zh": "我从前也是。",
+          "en": "I used to be the same.",
+          "start": 99.68,
+          "end": 101.56
+        }
+      ],
+      "shots": [
+        {
+          "id": "s1-shot1",
+          "start": 0,
+          "end": 19.26,
+          "asset": "retreat",
+          "in": 0,
+          "out": 10.333,
+          "loop": false,
+          "transition": 1.2,
+          "position": "50% 50%",
+          "fit": "cover",
+          "art": false
+        },
+        {
+          "id": "s1-shot2",
+          "start": 19.26,
+          "end": 36.08,
+          "asset": "roof",
+          "in": 0,
+          "out": 16.819999999999997,
+          "loop": false,
+          "transition": 1.2,
+          "position": "50% 50%",
+          "fit": "cover",
+          "art": true
+        },
+        {
+          "id": "s1-shot3",
+          "start": 36.08,
+          "end": 56.68,
+          "asset": "glaze-loop",
+          "in": 0,
+          "out": 5.167,
+          "loop": true,
+          "transition": 1.2,
+          "position": "50% 50%",
+          "fit": "cover",
+          "art": false
+        },
+        {
+          "id": "s1-shot4",
+          "start": 56.68,
+          "end": 90.28,
+          "asset": "temple",
+          "in": 0,
+          "out": 12.8,
+          "loop": false,
+          "transition": 1.2,
+          "position": "50% 50%",
+          "fit": "cover",
+          "art": true
+        },
+        {
+          "id": "s1-shot5",
+          "start": 90.28,
+          "end": 103.623,
+          "asset": "glaze-loop",
+          "in": 0,
+          "out": 5.167,
+          "loop": true,
+          "transition": 1.2,
+          "position": "50% 50%",
+          "fit": "cover",
+          "art": false
+        }
+      ],
+      "sounds": [],
+      "soundCaptions": []
+    },
+    {
+      "id": "memory",
+      "title": {
+        "zh": "回忆碎片",
+        "en": "Memory fragment"
+      },
+      "duration": 101.635,
+      "voice": {
+        "asset": "mix-memory",
+        "in": 0,
+        "out": 101.635,
+        "gain": 1.0,
+        "pan": 0,
+        "fadeIn": 0,
+        "fadeOut": 0
+      },
+      "cues": [
+        {
+          "id": "memory-c01",
+          "zh": "大报恩寺是个南京的景点，我过去总见。还拍过照。",
+          "en": "The Great Bao’en Temple was one of those places in Nanjing I used to see all the time. I’d even taken photos of it.",
+          "start": 0.3,
+          "end": 8.74
+        },
+        {
+          "id": "memory-c02",
+          "zh": "照片就夹在课表截图、外卖订单和表情包中间。拍的时候挺认真，过不了几天，自己都懒得翻。",
+          "en": "They ended up somewhere between screenshots of my timetable, food delivery orders and memes. I took them so seriously at the time. A few days later, I couldn’t even be bothered to look at them.",
+          "start": 9.04,
+          "end": 21.4
+        },
+        {
+          "id": "memory-c03",
+          "zh": "我知道，原址的塔在战乱中毁了，眼前的是现代建起来没几年的新塔——古典的轮廓配着玻璃，看着有些别扭。",
+          "en": "I knew the original pagoda had been destroyed in wartime. What stood there now was a modern reconstruction, only a few years old — a traditional silhouette in glass. It looked a bit odd, to be fair.",
+          "start": 21.72,
+          "end": 37.44
+        },
+        {
+          "id": "memory-c04",
+          "zh": "那时候，‘毁了’‘重建了’——介绍牌上几个毫无重量的字，读过去，就过去了。",
+          "en": "Back then, “destroyed” and “rebuilt” were just words on an information board. They carried no weight. I read them and moved on.",
+          "start": 37.94,
+          "end": 47.96
+        },
+        {
+          "id": "memory-c05",
+          "zh": "2023 年，我第一次离开了自己的时代。",
+          "en": "In 2023, I left my own time for the first time.",
+          "start": 49.54,
+          "end": 53.62
+        },
+        {
+          "id": "memory-c06",
+          "zh": "大明朝的人所知道的我的姓名、我的来处，都是另一个姑娘的。",
+          "en": "… In the Ming dynasty, the name people knew me by — and the place they believed I came from — belonged to another girl.",
+          "start": 54.14,
+          "end": 62.42
+        },
+        {
+          "id": "memory-c07",
+          "zh": "后来，我在司籍司做女史……每天写下那么多字，却没有哪一行，能解释我究竟是谁。",
+          "en": "Later, I became a court scribe in the Palace Office of Records… I wrote so many words every day, yet not a single line could explain who I really was.",
+          "start": 63.42,
+          "end": 75.86000000000001
+        },
+        {
+          "id": "memory-c08",
+          "zh": "有一天，我在废纸边上，偷偷写了家里的地址。",
+          "en": "One day, I secretly wrote my home address in the margin of a scrap of paper.",
+          "start": 77,
+          "end": 82.08
+        },
+        {
+          "id": "memory-c09",
+          "zh": "写完还想：这张纸若能有幸流传百世，人们看到估计要震惊地以为发现了世界另一大奇迹。",
+          "en": "Then I thought: if this scrap somehow survived for centuries, imagine the shock. People would think they’d discovered another wonder of the world.",
+          "start": 82.08,
+          "end": 91.98
+        },
+        {
+          "id": "memory-c10",
+          "zh": "可惜啊……它要是真能送到我妈手里，就好了。",
+          "en": "If only…  If only it could actually find its way to my mum.",
+          "start": 92.4,
+          "end": 99.5
+        }
+      ],
+      "shots": [
+        {
+          "id": "memory-shot1",
+          "start": 0,
+          "end": 9.04,
+          "asset": "glass-wide",
+          "in": 0,
+          "out": 9.04,
+          "loop": false,
+          "transition": 1.2,
+          "position": "50% 50%",
+          "fit": "cover",
+          "art": false
+        },
+        {
+          "id": "memory-shot2",
+          "start": 9.04,
+          "end": 49.54,
+          "asset": "glass",
+          "in": 0,
+          "out": 40.5,
+          "loop": false,
+          "transition": 1.2,
+          "position": "50% 50%",
+          "fit": "cover",
+          "art": false
+        },
+        {
+          "id": "memory-shot3",
+          "start": 49.54,
+          "end": 77,
+          "asset": "scribe",
+          "in": 0,
+          "out": 27.46,
+          "loop": false,
+          "transition": 1.2,
+          "position": "50% 50%",
+          "fit": "cover",
+          "art": true
+        },
+        {
+          "id": "memory-shot4",
+          "start": 77,
+          "end": 101.635,
+          "asset": "scribe-close",
+          "in": 0,
+          "out": 24.635000000000005,
+          "loop": false,
+          "transition": 1.2,
+          "position": "50% 50%",
+          "fit": "cover",
+          "art": true
+        }
+      ],
+      "sounds": [],
+      "soundCaptions": []
+    },
+    {
+      "id": "s3",
+      "title": {
+        "zh": "场景二",
+        "en": "Scene 2"
+      },
+      "duration": 173.095,
+      "voice": {
+        "asset": "mix-s3",
+        "in": 0,
+        "out": 173.095,
+        "gain": 1.0,
+        "pan": 0,
+        "fadeIn": 0,
+        "fadeOut": 0
+      },
+      "cues": [
+        {
+          "id": "s3-c01",
+          "zh": "路人：借过，劳驾。",
+          "en": "Passer-by: Excuse me. Coming through.",
+          "start": 0.5,
+          "end": 3.7800000000000002,
+          "subtitleOnly": true,
+          "needsVoice": false
+        },
+        {
+          "id": "s3-c02",
+          "zh": "琉璃这东西在大明不少见。有一次，是 1435 年，南京。",
+          "en": "Glazed ceramics were hardly unusual in the Ming dynasty. But there was this one time. Nanjing, 1435.",
+          "start": 4,
+          "end": 13.02
+        },
+        {
+          "id": "s3-c03",
+          "zh": "我借着另一双眼睛，看见了一座极美的琉璃宝塔。",
+          "en": "Through another pair of eyes, I saw the most beautiful pagoda, gleaming with coloured glaze.",
+          "start": 14.7,
+          "end": 23.04
+        },
+        {
+          "id": "s3-c04",
+          "zh": "最先看见的，是一片璀璨夺目的流光溢彩。",
+          "en": "At first, all I could see was a dazzling wash of colour and light.",
+          "start": 23.42,
+          "end": 28.16
+        },
+        {
+          "id": "s3-c05",
+          "zh": "往前走，塔身一点点显出来。五彩琉璃装饰着门券和塔檐。我仰着头，看到脖子发酸。",
+          "en": "As I walked closer, the pagoda slowly came into view. Coloured glazed tiles adorned its archways and eaves. I stared up until my neck ached.",
+          "start": 28.86,
+          "end": 38.94
+        },
+        {
+          "id": "s3-c06",
+          "zh": "风从高处经过，檐下的铃响了。",
+          "en": "The wind swept past high above, and the little bells beneath the eaves began to ring.",
+          "start": 39.68,
+          "end": 45.4
+        },
+        {
+          "id": "s3-c07",
+          "zh": "很轻，但它清晰的传进我的耳里，穿过六百年的光阴。",
+          "en": "Such a faint sound. Yet I heard it clearly, as though it had travelled through six hundred years to reach me.",
+          "start": 46.3,
+          "end": 56.58
+        },
+        {
+          "id": "s3-c08",
+          "zh": "我想起来了，我在六百年后曾见过它的——大报恩寺——就在我曾经的家不远的地方。",
+          "en": "Then I remembered. I’d seen it, six hundred years in the future — at the Great Bao’en Temple, not far from where I used to live.",
+          "start": 58.8,
+          "end": 72.32000000000001
+        },
+        {
+          "id": "s3-c09",
+          "zh": "那会它已被重建，被建成了一座玻璃材质的塔。",
+          "en": "By then, it had been rebuilt as a glass pagoda.",
+          "start": 73.26,
+          "end": 77.04
+        },
+        {
+          "id": "s3-c10",
+          "zh": "此刻，我以前在介绍牌上读到的那座塔，就这样真真实实地站在我面前。",
+          "en": "And now, the pagoda I’d only ever read about on an information board was standing right in front of me.",
+          "start": 77.74,
+          "end": 84.18
+        },
+        {
+          "id": "s3-c11",
+          "zh": "不是复原图，不是屏幕上转动的模型，也不是别人说‘据记载’的时候我努力拼出来的一点想象。",
+          "en": "Not an artist’s reconstruction. Not a rotating model on a screen. Not something I had to piece together in my head whenever someone said, “According to historical records…”",
+          "start": 84.6,
+          "end": 95
+        },
+        {
+          "id": "s3-c12",
+          "zh": "做建筑史研究的人，是不是该羡慕我这境遇？",
+          "en": "Surely anyone studying architectural history would envy me?",
+          "start": 97.85,
+          "end": 101.71000000000001
+        },
+        {
+          "id": "s3-c13",
+          "zh": "可我呢？我只是仰着头，呆呆地看着。",
+          "en": "And me? I just stood there, staring up at it.",
+          "start": 102.41,
+          "end": 106.97000000000001
+        },
+        {
+          "id": "s3-c14",
+          "zh": "旁边的人来来往往。有人扫地，有人说话，有人绕开我，接着往前走。",
+          "en": "People came and went around me. Someone was sweeping. Someone was talking. Others stepped around me and carried on walking.",
+          "start": 107.35,
+          "end": 115.35000000000001
+        },
+        {
+          "id": "s3-c15",
+          "zh": "没有谁像我一样，呆站在那里。对他们来说，今天不过是寻常的一天。",
+          "en": "No one else stood there transfixed like I did. To them, it was just another ordinary day.",
+          "start": 115.97,
+          "end": 122.97000000000001
+        },
+        {
+          "id": "s3-c16",
+          "zh": "我下意识往身侧摸了一下。竟然还想拿手机。",
+          "en": "Without thinking, I reached to my side. I was actually looking for my phone.",
+          "start": 123.87,
+          "end": 130.51000000000002
+        },
+        {
+          "id": "s3-c17",
+          "zh": "我还没忘了身为现代人的肌肉记忆。",
+          "en": "Some habits from my modern life were still there, apparently.",
+          "start": 131.03,
+          "end": 135.29000000000002
+        },
+        {
+          "id": "s3-c18",
+          "zh": "我想拍给妈妈看。",
+          "en": "…I wanted to take a picture for my mum.",
+          "start": 136.13,
+          "end": 141.61
+        },
+        {
+          "id": "s3-c19",
+          "zh": "想跟她说——你看，我们以前总路过的地方，那座审美堪忧的玻璃塔，原来是这样的。",
+          "en": "I wanted to tell her, “Look. You know that rather questionable glass pagoda we always used to walk past? This is what it once looked like.”",
+          "start": 142.09,
+          "end": 154.39000000000001
+        },
+        {
+          "id": "s3-c20",
+          "zh": "你是不是以为，那一刻，我想到了什么历史的宏大？",
+          "en": "You might think that, in that moment, I was struck by the sheer sweep of history.",
+          "start": 155.79,
+          "end": 163.57
+        },
+        {
+          "id": "s3-c21",
+          "zh": "没有。",
+          "en": "I wasn’t.",
+          "start": 163.57,
+          "end": 166.27
+        },
+        {
+          "id": "s3-c22",
+          "zh": "我只是很想他们。我的，家人。",
+          "en": "I just missed them. My family.",
+          "start": 166.79,
+          "end": 170.85000000000002
+        }
+      ],
+      "shots": [
+        {
+          "id": "s3-shot1",
+          "start": 0,
+          "end": 28.86,
+          "asset": "pagoda-front",
+          "in": 0,
+          "out": 28.86,
+          "loop": false,
+          "transition": 1.2,
+          "position": "50% 50%",
+          "fit": "cover",
+          "art": true
+        },
+        {
+          "id": "s3-shot2",
+          "start": 28.86,
+          "end": 73.26,
+          "asset": "pagoda",
+          "in": 0,
+          "out": 44.400000000000006,
+          "loop": false,
+          "transition": 1.2,
+          "position": "50% 50%",
+          "fit": "cover",
+          "art": true
+        },
+        {
+          "id": "s3-shot3",
+          "start": 73.26,
+          "end": 77.74,
+          "asset": "glass-wide",
+          "in": 0,
+          "out": 4.47999999999999,
+          "loop": false,
+          "transition": 1.2,
+          "position": "50% 50%",
+          "fit": "cover",
+          "art": false
+        },
+        {
+          "id": "s3-shot4",
+          "start": 77.74,
+          "end": 107.35,
+          "asset": "pagoda",
+          "in": 0,
+          "out": 29.61,
+          "loop": false,
+          "transition": 1.2,
+          "position": "50% 50%",
+          "fit": "cover",
+          "art": true
+        },
+        {
+          "id": "s3-shot5",
+          "start": 107.35,
+          "end": 136.13,
+          "asset": "people",
+          "in": 0,
+          "out": 28.78,
+          "loop": false,
+          "transition": 1.2,
+          "position": "50% 50%",
+          "fit": "cover",
+          "art": true
+        },
+        {
+          "id": "s3-shot6",
+          "start": 136.13,
+          "end": 155.79,
+          "asset": "pagoda",
+          "in": 0,
+          "out": 19.659999999999997,
+          "loop": false,
+          "transition": 1.2,
+          "position": "50% 50%",
+          "fit": "cover",
+          "art": true
+        },
+        {
+          "id": "s3-shot7",
+          "start": 155.79,
+          "end": 173.095,
+          "asset": "people",
+          "in": 0,
+          "out": 17.305000000000007,
+          "loop": false,
+          "transition": 1.2,
+          "position": "50% 50%",
+          "fit": "cover",
+          "art": true
+        }
+      ],
+      "sounds": [],
+      "soundCaptions": [
+        {
+          "start": 0,
+          "end": 4,
+          "caption": {
+            "zh": "脚步经过",
+            "en": "Footsteps passing"
+          }
+        },
+        {
+          "start": 44.8,
+          "end": 57,
+          "caption": {
+            "zh": "檐下铃声",
+            "en": "A bell beneath the eaves"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": {
+        "zh": "场景三",
+        "en": "Scene 3"
+      },
+      "duration": 92.081,
+      "voice": {
+        "asset": "mix-s4",
+        "in": 0,
+        "out": 92.081,
+        "gain": 1.0,
+        "pan": 0,
+        "fadeIn": 0,
+        "fadeOut": 0
+      },
+      "cues": [
+        {
+          "id": "s4-c01",
+          "zh": "同行女子：走吧，还等着呢。",
+          "en": "Woman with her: Come on. They’re waiting for us.",
+          "start": 0.2,
+          "end": 2.8,
+          "subtitleOnly": true,
+          "needsVoice": false
+        },
+        {
+          "id": "s4-c02",
+          "zh": "……嗯。",
+          "en": "…Mm.",
+          "start": 2.8,
+          "end": 4.9799999999999995,
+          "subtitleOnly": false,
+          "needsVoice": true
+        },
+        {
+          "id": "s4-c03",
+          "zh": "我应了，却呆呆的，没有动作……",
+          "en": "I answered, but I just stood there. I couldn’t seem to move…",
+          "start": 6.54,
+          "end": 11.28
+        },
+        {
+          "id": "s4-c04",
+          "zh": "我想起从前，我们总说‘下次’。",
+          "en": "I thought of how we used to say “next time” all the time.",
+          "start": 12.32,
+          "end": 16.34
+        },
+        {
+          "id": "s4-c05",
+          "zh": "南京朋友：下次天气好一点再来嘛。下次吧，欸要不下次吧。",
+          "en": "Friend in Nanjing: We’ll come back when the weather’s nicer. Next time, yeah? Actually… let’s leave it till next time.",
+          "start": 16.8,
+          "end": 23.5,
+          "subtitleOnly": true,
+          "needsVoice": false
+        },
+        {
+          "id": "s4-c06",
+          "zh": "同行女子：下次再看吧。",
+          "en": "Woman with her: We can look again next time.",
+          "start": 23.5,
+          "end": 26.78,
+          "subtitleOnly": true,
+          "needsVoice": false
+        },
+        {
+          "id": "s4-c07",
+          "zh": "一座每天都能看见的建筑，很容易让人相信，它会一直等在那里。",
+          "en": "When you see a building every day, it’s easy to believe it will always be there, waiting.",
+          "start": 28.79,
+          "end": 34.47
+        },
+        {
+          "id": "s4-c08",
+          "zh": "可是……我知道这座塔后来的命运。",
+          "en": "But… I knew what would eventually happen to this pagoda.",
+          "start": 35.21,
+          "end": 38.25
+        },
+        {
+          "id": "s4-c09",
+          "zh": "却不知道眼前这些人的。",
+          "en": "I didn’t know what would happen to the people in front of me.",
+          "start": 40.47,
+          "end": 43.07
+        },
+        {
+          "id": "s4-c10",
+          "zh": "也不知道我自己的。",
+          "en": "...Or to me.",
+          "start": 43.65,
+          "end": 44.71
+        },
+        {
+          "id": "s4-c11",
+          "zh": "我不知道还能不能再来这里。也不知道，还能不能回家。",
+          "en": "I didn’t know if I would ever come back here ...Or whether I would ever make it home.",
+          "start": 45.13,
+          "end": 50.089999999999996
+        },
+        {
+          "id": "s4-c12",
+          "zh": "所以我固执地，又多看了一会儿。",
+          "en": "So I stubbornly stayed and looked a little longer.",
+          "start": 50.63,
+          "end": 53.55
+        },
+        {
+          "id": "s4-c13",
+          "zh": "璀璨的琉璃，塔下扫地的僧人，门边停着的担子，风吹动的衣角……",
+          "en": "The brilliant glazed tiles. The monk sweeping beneath the pagoda. The carrying pole resting by the gate. The hems of robes stirring in the wind…",
+          "start": 54.57,
+          "end": 65.71000000000001
+        },
+        {
+          "id": "s4-c14",
+          "zh": "还有刚才那声催促。",
+          "en": "And that voice, calling me to hurry.",
+          "start": 66.47,
+          "end": 69.11000000000001
+        },
+        {
+          "id": "s4-c15",
+          "zh": "都告诉我，这里的人正在过他们自己的日子，不是在替后世扮演一段历史。",
+          "en": "It all reminded me: these people were simply living their lives. They weren’t here to act out history for those who came after them.",
+          "start": 69.47,
+          "end": 79.07000000000001
+        },
+        {
+          "id": "s4-c16",
+          "zh": "我也得跟上去，我也要继续我在异乡的日子。",
+          "en": "I had to catch up with them, too. I had a life to carry on with, far from home.",
+          "start": 80.19,
+          "end": 86.89
+        },
+        {
+          "id": "s4-c17",
+          "zh": "来了。",
+          "en": "Coming!",
+          "start": 87.1,
+          "end": 90.39999999999999,
+          "subtitleOnly": false,
+          "needsVoice": true
+        }
+      ],
+      "shots": [
+        {
+          "id": "s4-shot1",
+          "start": 0,
+          "end": 16.8,
+          "asset": "pagoda-front",
+          "in": 0,
+          "out": 16.8,
+          "loop": false,
+          "transition": 1.2,
+          "position": "50% 50%",
+          "fit": "cover",
+          "art": true
+        },
+        {
+          "id": "s4-shot2",
+          "start": 16.8,
+          "end": 23.5,
+          "asset": "glass",
+          "in": 0,
+          "out": 6.699999999999999,
+          "loop": false,
+          "transition": 1.2,
+          "position": "50% 50%",
+          "fit": "cover",
+          "art": false
+        },
+        {
+          "id": "s4-shot3",
+          "start": 23.5,
+          "end": 28.79,
+          "asset": "pagoda-front",
+          "in": 0,
+          "out": 5.289999999999999,
+          "loop": false,
+          "transition": 1.2,
+          "position": "50% 50%",
+          "fit": "cover",
+          "art": true
+        },
+        {
+          "id": "s4-shot4",
+          "start": 28.79,
+          "end": 40.47,
+          "asset": "pagoda",
+          "in": 0,
+          "out": 11.68,
+          "loop": false,
+          "transition": 1.2,
+          "position": "50% 50%",
+          "fit": "cover",
+          "art": true
+        },
+        {
+          "id": "s4-shot5",
+          "start": 40.47,
+          "end": 54.57,
+          "asset": "people-2",
+          "in": 0,
+          "out": 14.100000000000001,
+          "loop": false,
+          "transition": 1.2,
+          "position": "50% 50%",
+          "fit": "cover",
+          "art": true
+        },
+        {
+          "id": "s4-shot6",
+          "start": 54.57,
+          "end": 87.1,
+          "asset": "people",
+          "in": 0,
+          "out": 32.529999999999994,
+          "loop": false,
+          "transition": 1.2,
+          "position": "50% 50%",
+          "fit": "cover",
+          "art": true
+        },
+        {
+          "id": "s4-shot7",
+          "start": 87.1,
+          "end": 92.081,
+          "asset": "pagoda",
+          "in": 0,
+          "out": 4.981000000000009,
+          "loop": false,
+          "transition": 1.2,
+          "position": "50% 50%",
+          "fit": "cover",
+          "art": true
+        }
+      ],
+      "sounds": [],
+      "soundCaptions": [
+        {
+          "start": 0,
+          "end": 3,
+          "caption": {
+            "zh": "身后脚步靠近",
+            "en": "Footsteps approach from behind"
+          }
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "title": {
+        "zh": "场景四",
+        "en": "Scene 4"
+      },
+      "duration": 77.388,
+      "voice": {
+        "asset": "mix-s5",
+        "in": 0,
+        "out": 77.388,
+        "gain": 1.0,
+        "pan": 0,
+        "fadeIn": 0,
+        "fadeOut": 0
+      },
+      "cues": [
+        {
+          "id": "s5-c01",
+          "zh": "很久之后的后来，再醒来时，我只剩下意识，依附在这些与我有过联系的古物上。",
+          "en": "Much, much later,  when I awoke again, all that remained of me was my consciousness, bound to these ancient objects I had once been connected to.",
+          "start": 1,
+          "end": 10.56
+        },
+        {
+          "id": "s5-c02",
+          "zh": "我听见这里的人谈起，才知道——已经是 2026 年。",
+          "en": "I only learnt from the people talking around me that it was now 2026.",
+          "start": 10.9,
+          "end": 16.22
+        },
+        {
+          "id": "s5-c03",
+          "zh": "在这个博物馆里，站到这组琉璃面前，我停了很久。",
+          "en": "Here in the museum, I stopped in front of these glazed ornaments and stayed for a long time.",
+          "start": 17.44,
+          "end": 23.96
+        },
+        {
+          "id": "s5-c04",
+          "zh": "它们与我当初在大明朝看到的琉璃塔上的琉璃异曲同工。",
+          "en": "They reminded me of the glazed decorations I’d seen on that pagoda in the Ming dynasty.",
+          "start": 24.26,
+          "end": 28.419999999999998
+        },
+        {
+          "id": "s5-c05",
+          "zh": "虽然都是明代的琉璃，但它们来自山西，琉璃塔上的琉璃来自景德镇。",
+          "en": "Both were made in the Ming dynasty, but these came from Shanxi. The glazed ceramics on the pagoda came from Jingdezhen.",
+          "start": 28.92,
+          "end": 36.44
+        },
+        {
+          "id": "s5-c06",
+          "zh": "相似的，是光落在釉面上的那一刻。",
+          "en": "What felt the same was that moment when light touched the glaze.",
+          "start": 37.44,
+          "end": 41.98
+        },
+        {
+          "id": "s5-c07",
+          "zh": "它们从前高悬在屋脊上。",
+          "en": "They, too, once stood high along a roof ridge.",
+          "start": 42.7,
+          "end": 45.42
+        },
+        {
+          "id": "s5-c08",
+          "zh": "也许有人来烧香，偶尔抬头，看见琉璃瓦在日光里亮了一下。",
+          "en": "Perhaps someone came to burn incense, glanced up for a moment and saw the glazed tiles catch the sunlight.",
+          "start": 46.02,
+          "end": 52.96
+        },
+        {
+          "id": "s5-c09",
+          "zh": "更多的时候，人们忙着自己的事，连头也没有抬。",
+          "en": "Most of the time, though, people were busy with their own lives. They never even looked up.",
+          "start": 53.76,
+          "end": 58.76
+        },
+        {
+          "id": "s5-c10",
+          "zh": "我不知道此时此刻南京的那座塔看起来，是不是还和我记忆中的一样。",
+          "en": "I don’t know whether the pagoda in Nanjing still looks the way I remember it.",
+          "start": 60.1,
+          "end": 64.44000000000001
+        },
+        {
+          "id": "s5-c11",
+          "zh": "但，如果能回去，我大概还是会说——这玻璃塔，真有点别扭。",
+          "en": "...But if I could go back, I’d probably still say… that glass pagoda does look a bit odd.",
+          "start": 64.92,
+          "end": 77.388
+        }
+      ],
+      "shots": [
+        {
+          "id": "s5-shot1",
+          "start": 0,
+          "end": 37.44,
+          "asset": "glaze-loop",
+          "in": 0,
+          "out": 5.167,
+          "loop": true,
+          "transition": 1.2,
+          "position": "50% 50%",
+          "fit": "cover",
+          "art": false
+        },
+        {
+          "id": "s5-shot2",
+          "start": 37.44,
+          "end": 60.1,
+          "asset": "roof-glaze",
+          "in": 0,
+          "out": 22.660000000000004,
+          "loop": false,
+          "transition": 1.2,
+          "position": "50% 50%",
+          "fit": "cover",
+          "art": true
+        },
+        {
+          "id": "s5-shot3",
+          "start": 60.1,
+          "end": 77.388,
+          "asset": "glaze-loop",
+          "in": 0,
+          "out": 5.167,
+          "loop": true,
+          "transition": 1.2,
+          "position": "50% 50%",
+          "fit": "cover",
+          "art": false
+        }
+      ],
+      "sounds": [],
+      "soundCaptions": []
+    }
+  ],
+  "notes": [],
+  "facts": [
+    {
+      "title": {
+        "zh": "馆方记录 · 这组构件",
+        "en": "Museum record · These tiles"
+      },
+      "text": {
+        "zh": "大英博物馆藏品编号 2006,0503.1.1–20。这组明代琉璃构件来自山西，馆方说明原属两座建筑；二十世纪初被重新排列为四行，每行五块，组成今天的屏风式展示。",
+        "en": "British Museum registration 2006,0503.1.1–20. These Ming glazed tiles come from Shanxi. The museum describes them as originating from two buildings, rearranged in the early twentieth century into four rows of five tiles."
+      },
+      "url": "https://www.britishmuseum.org/collection/object/A_2006-0503-1-1-20",
+      "source": "British Museum · Collection Online"
+    },
+    {
+      "title": {
+        "zh": "故事中的大报恩寺",
+        "en": "The Great Bao’en Temple in the story"
+      },
+      "text": {
+        "zh": "南京的琉璃塔是讲述者回忆中的另一处建筑，不是这组山西构件的来源。剧本涉及的景德镇材料来源等历史细节，保留为故事背景，尚未在本页作为经馆方确认的展品事实列出。",
+        "en": "The pagoda in Nanjing belongs to the narrator’s memory. It is not the source of these Shanxi tiles. Further historical details in the script, including the Jingdezhen attribution, are not presented here as verified facts about this object."
+      }
+    },
+    {
+      "title": {
+        "zh": "艺术复原与角色叙事",
+        "en": "Artistic reconstruction and fiction"
+      },
+      "text": {
+        "zh": "古代寺庙、人物与琉璃塔画面为故事的艺术复原。穿越经历、个人记忆和对白属于角色叙事，并非历史见证或建筑的精确复原。",
+        "en": "The historical temple, people and pagoda scenes are artistic reconstructions. Time travel, personal memories and dialogue form a fictional narrative, not historical testimony or an exact architectural reconstruction."
+      }
+    }
+  ],
+  "intro": {
+    "asset": "candle-wall",
+    "position": "50% 50%",
+    "fit": "cover",
+    "transition": 0
+  }
+}

@@ -1,0 +1,13 @@
+.entry-gate{position:absolute;inset:0;z-index:1000;display:flex;flex-direction:column;padding:32px 28px 44px;box-sizing:border-box;background:radial-gradient(ellipse at 15% 85%,#3a3a2870,transparent 65%),#111b17;color:#eadfcd;font-family:var(--font-title,Georgia,serif)}
+.entry-gate[hidden]{display:none}
+.entry-languages{display:flex;align-items:center;justify-content:flex-end;gap:10px;font-family:system-ui,sans-serif;font-size:13px}
+.entry-languages button{min-width:44px;min-height:44px;padding:6px;background:none;border:0;border-bottom:1px solid transparent;color:#c7c6b9;font-size:13px;font-weight:400}
+.entry-languages button[aria-pressed=true]{border-bottom-color:#bba581;color:#f3e6cd}
+.entry-copy{margin:auto 0;max-width:100%;font-weight:400}
+.entry-brand{font-family:Georgia,serif;font-style:italic;font-size:24px;letter-spacing:.035em;margin:0 0 30px;color:#cdb48c}
+.entry-gate h1{font-size:27px;line-height:1.4;font-weight:400;letter-spacing:.01em;margin:0 0 28px}
+.entry-advice{padding:18px 0;border-top:1px solid #bca17c45;border-bottom:1px solid #bca17c45}
+.entry-advice p{font-size:16px;line-height:1.8;margin:0 0 12px}.entry-advice p:last-child{margin-bottom:0}
+.entry-note{font-size:13px;line-height:1.8;color:#bab8a9;margin:24px 0 32px}
+.entry-enter{width:100%;min-height:48px;display:flex;align-items:center;justify-content:space-between;padding:12px 16px;border:1px solid #bca17c80;background:#bca17c14;border-radius:4px;color:#f0e2ca;font-size:14px;font-weight:400}
+.entry-enter:hover{background:#bca17c24}.entry-gate button:focus-visible{outline:2px solid #d1b78b;outline-offset:4px}

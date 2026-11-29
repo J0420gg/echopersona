@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#111b17">
+  <meta name="description" content="EchoPersona：以互动叙事为核心的博物馆导览体验。Discover the people, lives and history behind museum objects through interactive storytelling.">
+  <title>EchoPersona</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23111b17'/%3E%3Cpath d='M13 7h6l-1 7q7 10-2 12Q7 24 14 14Zm6 9 6-5-3 10M13 12Q5 8 7 18l5 3' fill='none' stroke='%23b6a184' stroke-width='1.6' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="preload" as="image" href="assets/welcome-home-20261020.png" fetchpriority="high">
+  <link rel="stylesheet" href="style.css?v=20261027-scene-clock">
+  <link rel="stylesheet" href="guide.css?v=20261027-scene-clock">
+  <link rel="stylesheet" href="dragon.css?v=20261027-scene-clock">
+  <link rel="stylesheet" href="welcome.css?v=20261027-scene-clock">
+  <link rel="stylesheet" href="viewport.css?v=20261027-scene-clock">
+  <link rel="stylesheet" href="entry.css?v=20261027-scene-clock">
+  <script type="module" src="app.js?v=20261027-scene-clock"></script>
+</head>
+<body>
+<div class="phone-viewport"><div class="phone-stage">
+<section class="entry-gate" id="entry-gate" role="dialog" aria-modal="true" aria-labelledby="entry-title">
+  <div class="entry-languages" aria-label="Language / 语言"><button data-entry-language="en" aria-pressed="true">EN</button><span>/</span><button data-entry-language="zh" aria-pressed="false">中文</button></div>
+  <div class="entry-copy"><p class="entry-brand">EchoPersona</p><h1 id="entry-title">Before you begin</h1><div class="entry-advice"><p id="entry-browser">We recommend using Google Chrome.</p><p id="entry-headphones">For the best experience, wear headphones.</p></div><p class="entry-note" id="entry-note">Take a moment to settle in, then follow her story.</p><button id="entry-enter" class="entry-enter">Enter the experience <span aria-hidden="true">→</span></button></div>
+</section>
+<main inert class="app" id="app" data-screen="home" data-guide="true">
+  <div id="guide" class="guide-host"></div>
+  <div class="visual" aria-hidden="true"><img id="scene-image" alt=""><div class="image-shade"></div></div>
+  <header class="topbar">
+    <button class="guide-back" id="guide-back" type="button" hidden><svg aria-hidden="true" viewBox="0 0 24 24"><path d="m14 6-6 6 6 6"/></svg><span>返回</span></button>
+    <p class="scene-label" id="scene-label">洪武执壶</p>
+    <div class="languages" role="group" aria-label="语言 / Language"><button type="button" data-lang="zh" aria-pressed="false">中文</button><span aria-hidden="true">/</span><button type="button" data-lang="en" aria-pressed="true">EN</button></div>
+  </header>
+  <section class="intro" id="intro" aria-labelledby="intro-title" hidden>
+    <p class="eyebrow" id="intro-era">明 · 洪武</p>
+    <h1 id="intro-title" tabindex="-1">洪武釉里红缠枝莲纹执壶</h1>
+    <p class="intro-note" id="intro-note">全六幕</p>
+    <button class="primary" id="start" type="button"><span id="start-label">开始故事</span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 12h15m-5-5 5 5-5 5"/></svg></button>
+  </section>
+  <nav class="story-tools" aria-label="故事工具 / Story tools"><button type="button" data-panel="review">故事回顾</button><button type="button" data-panel="switch">切换场景</button></nav>
+  <section class="player" id="player" aria-label="故事播放器" hidden>
+    <div class="caption-area"><p class="caption" id="caption" aria-live="off"></p></div>
+    <div class="progress" id="progress" role="progressbar" aria-label="本幕播放进度" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span id="progress-fill"></span></div>
+    <div class="controls"><button class="pause" type="button" id="pause"><svg aria-hidden="true" viewBox="0 0 20 20" id="pause-icon"><path d="M6.5 4v12M13.5 4v12"/></svg><span id="pause-label">暂停</span></button><button class="skip" type="button" id="skip"><span id="skip-label">跳过本幕</span><svg aria-hidden="true" viewBox="0 0 20 20"><path d="m7 4 6 6-6 6"/></svg></button></div>
+  </section>
+  <section class="ending" id="ending" aria-labelledby="end-title" hidden><p class="eyebrow" id="end-eyebrow">洪武执壶</p><h1 id="end-title" tabindex="-1">故事结束</h1><div class="end-rule"></div><button class="recommendation" type="button" id="recommendation"></button><button class="primary" type="button" id="replay">重新观看</button><button class="return" type="button" id="home">返回中国馆</button></section>
+  <p class="sr-only" role="status" id="status"></p>
+</main>
+</div></div>
+<noscript>请启用 JavaScript 以观看故事。Please enable JavaScript to read the story.</noscript>
+</body>
+</html>
