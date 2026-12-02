@@ -6,7 +6,7 @@ const dragonWords={zh:{title:'明代龙纹琉璃屋脊构件组',note:'全四幕
 export function createDragonStory(project,{getLanguage,onRender,onNavigate,getPages,preview=false,playback=null,resolve=src=>src}){
  const isHongwu=project.id==='hongwu';
  const words=isHongwu?Object.fromEntries(['zh','en'].map(lang=>[lang,{...dragonWords[lang],...hongwuCopy[lang],start:lang==='zh'?'听她讲述':'Listen to her story',replay:lang==='zh'?'重新聆听':'Listen again',note:lang==='zh'?'全六幕':'Six scenes'}])):dragonWords;
- const player=new DragonTimeline(project,getLanguage());let active=false,lastUI='',lastScene=-1,staying=false,stayTimer=null,stayReply=false;
+ const player=new DragonTimeline(project,getLanguage());let active=false,lastLabels='',lastUI='',lastScene=-1,staying=false,stayTimer=null,stayReply=false;
  const stage=document.createElement('div');stage.className='dragon-stage';stage.hidden=true;document.querySelector('.visual').prepend(stage);
  const volume=document.createElement('details');volume.className='dragon-volume';volume.hidden=true;volume.innerHTML='<summary aria-label="音量 / Volume"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M11 5 6 9H3v6h3l5 4V5ZM15 8q4 4 0 8M18 5q7 7 0 14"/></svg></summary><label><span></span><input type="range" min="0" max="1" step=".05" value=".85"></label>';$('player').querySelector('.controls').append(volume);
  const choice=document.createElement('section');choice.className='dragon-choice';choice.hidden=true;$('app').append(choice);
@@ -21,7 +21,7 @@ export function createDragonStory(project,{getLanguage,onRender,onNavigate,getPa
  function jump(index){media.allowSceneTransition=!preview&&active&&player.screen==='story';player.jump(index);lastScene=-1;error.hidden=true;staying=false;onRender();}
  volume.addEventListener('input',e=>{media.volume=Number(e.target.value);});
  choice.addEventListener('click',e=>{const a=e.target.closest('[data-action]')?.dataset.action;if(a==='memory')jump(1);if(a==='next'){player.skip();lastScene=-1;onRender();}});
- function retry(){player.reading=false;error.hidden=true;media.scene=null;media.setScene(player.current,player.time);media.seek(player.time);media.shotKey='';player.paused=false;onRender();}
+ function retry(){player.reading=false;error.hidden=true;media.scene=null;media.setScene(player.current,player.time);media.seek(player.time);media.shotKey='';player.paused=false;onRender();media.activateSound();}
  function toggle(){if(preview&&player.time>=player.current.duration)seek(0);player.toggle();onRender();}
  error.addEventListener('click',e=>{const a=e.target.dataset.action;if(a==='read'){player.reading=true;player.paused=false;error.hidden=true;lastUI='';onRender();}if(a==='retry')retry();});
  ending.addEventListener('click',e=>{if(e.target.dataset.action==='stay'){staying=true;stayReply=false;clearTimeout(stayTimer);stayTimer=setTimeout(()=>{if(active&&staying){stayReply=true;onRender();}},2000);player.time=0;media.scene=null;media.setScene(player.current,0);onRender();}if(e.target.dataset.action==='facts')openFacts();});
@@ -33,10 +33,13 @@ export function createDragonStory(project,{getLanguage,onRender,onNavigate,getPa
   if(!facts.isConnected)document.body.append(facts);facts.showModal();close.focus();}
  function render(){if(!active)return;const t=words[player.lang];const screen=player.screen;const inStory=screen==='story';
   stage.hidden=false;$('app').dataset.story=player.project.id;$('app').dataset.screen=screen;$('app').dataset.staying=String(staying);$('app').dataset.scene=String(player.scene+1);$('app').dataset.cue=String(player.cue);$('app').dataset.paused=String(player.paused);$('app').dataset.time=player.time.toFixed(2);$('app').dataset.loading=String(inStory&&!player.reading&&(!media.voiceReady||media.voice.readyState<3));
+  const labels=[screen,player.scene,player.lang,player.paused,player.boundary,staying,stayReply].join('|');
+  if(labels!==lastLabels){lastLabels=labels;
   $('intro').hidden=screen!=='intro';$('player').hidden=!inStory;$('ending').hidden=screen!=='ending';volume.hidden=!inStory;choice.hidden=isHongwu||preview||!inStory||!player.boundary;
   ending.hidden=isHongwu||screen!=='ending';$('intro-era').textContent=isHongwu?hongwuCopy[player.lang].era:player.lang==='zh'?'明代 · 山西｜33号展厅':'MING · SHANXI | ROOM 33';$('intro-title').textContent=t.title;$('intro-note').textContent=t.note;$('start-label').textContent=t.start;$('scene-label').textContent=inStory?(isHongwu?t.name+' · ':'')+player.current.title[player.lang]:t.title;
   $('pause-label').textContent=player.paused?t.resume:t.pause;$('pause-icon').innerHTML=player.paused?'<path d="m6 3 10 7-10 7Z"/>':'<path d="M6.5 4v12M13.5 4v12"/>';$('skip-label').textContent=t.skip;$('end-title').textContent=staying?(stayReply?(player.lang==='zh'?'……好。':'…All right.'):(player.lang==='zh'?'再看一会儿。':'A little longer.')):t.end;$('end-eyebrow').textContent=t.title;$('replay').textContent=t.replay;$('home').textContent=t.home;
   document.title=t.title+' · '+'EchoPersona';document.documentElement.lang=player.lang==='zh'?'zh-CN':'en';
+  }
   const cueIndex=activeCue(player.current,player.time),cue=player.current.cues[cueIndex];
   const sound=player.current.soundCaptions.find(s=>s.caption&&player.time>=s.start&&player.time<s.end);
   const text=player.text+(sound?' ['+sound.caption[player.lang]+']':'');
@@ -48,7 +51,7 @@ export function createDragonStory(project,{getLanguage,onRender,onNavigate,getPa
   $('progress').setAttribute('aria-label',player.lang==='zh'?'本段播放进度，轻触跳转':'Chapter progress, click to seek');
   const scene=player.current;
   const stamp=isHongwu?'':(scene.id==='s3'&&player.time<7)?(player.lang==='zh'?'1435 年｜中国明朝 · 南京':'1435 | NANJING, MING CHINA'):(scene.id==='memory'&&player.time<8)?(player.lang==='zh'?'南京｜2023 年穿越前的记忆':'NANJING | BEFORE 2023'):(scene.id==='s5'&&player.time<1)?'2026 · '+(player.lang==='zh'?'此刻':'NOW'):'';
-  const shot=activeShot(scene,player.time);const art=shot?.art?t.art:'';note.textContent=inStory?((!media.voiceReady&&!player.reading?t.loading:'')||stamp||art||(player.reading?t.reading:'')):'';note.hidden=!note.textContent;
+  const shot=activeShot(scene,player.time);const art=shot?.art?t.art:'';note.textContent=inStory?((media.waitingForVideo&&inStory&&!player.paused?(player.lang==='zh'?'正在缓冲画面…':'Buffering video…'):!player.reading&&(!media.voiceReady||media.voice.seeking||media.voice.readyState<3)?t.loading:'')||stamp||art||(player.reading?t.reading:'')):'';note.hidden=!note.textContent;
   const key=[screen,player.scene,player.lang,player.boundary,staying].join(':');
   if(lastUI!==key){lastUI=key;
    volume.querySelector('span').textContent=t.volume;volume.querySelector('input').setAttribute('aria-label',t.volume);volume.querySelector('summary').setAttribute('aria-label',t.volume);
@@ -60,20 +63,22 @@ export function createDragonStory(project,{getLanguage,onRender,onNavigate,getPa
   if(lastScene!==player.scene){const transition=media.allowSceneTransition||(lastScene>=0&&inStory);lastScene=player.scene;media.scene=null;media.setScene(scene,player.time);media.seek(player.time);media.allowSceneTransition=transition;}
   if(isHongwu&&screen==='ending'){media.cancelVisual();media.shotKey='';}
   media.update(scene,screen==='ending'?(staying?player.time:0):player.time,inStory&&!player.paused,player.reading);
+  if(inStory&&!player.paused&&!media.warm&&media.voiceReady&&!media.voice.seeking&&media.voice.readyState>=3&&media.voice.buffered.length&&media.voice.buffered.end(media.voice.buffered.length-1)-media.voice.currentTime>4){media.warmNext(player.project.scenes[player.nextIndex()]);}
   if(screen==='ending'){media.stop();if(staying){const loop=scene.shots.find(s=>s.asset==='glaze-loop');if(loop&&media.shotKey!=='stay'){media.showShot(loop,false);media.shotKey='stay';}if(media.video&&!media.reduced){media.video.loop=true;media.video.dataset.endingLoop='true';media.video.play().catch(()=>{});}}}
  }
  function tick(delta){media.tickVisual(delta,!active||player.paused||(!player.reading&&media.voice.paused));if(!active||player.screen!=='story'||player.paused)return;
   const scene=player.current,len=media.voiceLength(scene);
+  if(media.waitingForVideo)return;
   if(player.reading)player.time+=delta/1000;
   else if(media.scene===scene&&!media.failed&&media.voiceReady){
    if(player.time>=len-.04||media.voice.ended)player.time+=delta/1000;
-   else if(!media.voice.paused&&media.voice.readyState>=3)player.time=Math.max(0,media.voice.currentTime-media.voiceStart(scene));
+   else if(!media.voice.paused&&!media.voice.seeking&&media.voice.readyState>=3)player.time=Math.max(0,media.voice.currentTime-media.voiceStart(scene));
   }
   if(player.time>=scene.duration){player.time=scene.duration;if(preview){player.pause();player.boundary=false;}else player.finish();}
  }
  return {player,media,render,tick,seek,jump,toggle,retry,
   get previewState(){return {scene:player.scene,time:player.time,paused:player.paused,status:!active||player.screen!=='story'?'idle':!error.hidden?'error':player.time>=player.current.duration?'ended':!media.voiceReady||media.voice.readyState<3?'loading':player.paused?'paused':'playing',error:!error.hidden?error.querySelector('span')?.textContent||'素材暂时无法载入。':''};},
-  enter(route,snapshot){active=true;player.lang=getLanguage();staying=false;lastScene=-1;lastUI='';error.hidden=true;stage.hidden=false;if(route.type==='intro')player.home();else if(route.type==='ending'){player.scene=player.project.scenes.length-1;player.screen='ending';player.paused=true;}else if(snapshot)player.restore(snapshot);else player.start();render();},
+  enter(route,snapshot){lastLabels='';active=true;player.lang=getLanguage();staying=false;lastScene=-1;lastUI='';error.hidden=true;stage.hidden=false;if(route.type==='intro')player.home();else if(route.type==='ending'){player.scene=player.project.scenes.length-1;player.screen='ending';player.paused=true;}else if(snapshot)player.restore(snapshot);else player.start();render();},
   leave(){active=false;clearTimeout(stayTimer);$('progress').setAttribute('role','progressbar');$('progress').removeAttribute('tabindex');media.reset();stage.hidden=true;volume.hidden=true;volume.open=false;choice.hidden=true;note.hidden=true;error.hidden=true;ending.hidden=true;if(facts.open)facts.close();delete $('app').dataset.story;delete $('app').dataset.staying;},
   setProject(p,target){player.project=normalizeProject(p);player.reading=false;if(target)player.restore({screen:'story',...target});else player.home();media.setProject(p);error.hidden=true;lastScene=-1;lastUI='';},
  };
