@@ -1,3 +1,4 @@
+import {devicePath,preparedUrl,isPrepared} from './preload.js';
 import {previews} from './story-previews.js';
 import {SceneVisual} from './visual.js?v=20261027-scene-clock';
 import {activeShot,envelope} from './dragon-timeline.js?v=20261027-scene-clock';
@@ -23,9 +24,7 @@ export class DragonMedia {
   this.voiceReady=true;
  }
  mobileSource(src){
-  if(!this.mobile||!this.playback||!src?.startsWith('assets/playback/'))return src;
-  if(src.endsWith('.mp3')&&this.voice.canPlayType('audio/mp4'))return src.slice(0,-4)+'-lite.m4a';
-  return src.endsWith('.mp4')?src.slice(0,-4)+'-lite.mp4':src;
+  return this.playback?devicePath(src):src;
  }
  warmNext(scene){
   if(!scene||!this.mobile||!this.playback||this.warm?.scene===scene)return;
@@ -39,10 +38,10 @@ export class DragonMedia {
  voiceSpec(scene=this.scene){const track=this.playback?.scenes?.[scene?.id];return track?{...track,in:0,out:track.duration,pan:0,fadeIn:0,fadeOut:0}:{...scene.voice,src:this.source(scene.voice.asset)};}
  voiceStart(scene=this.scene){return this.voiceSpec(scene).in;}
  voiceLength(scene=this.scene){const v=this.voiceSpec(scene);return v.out-v.in;}
- videoSource(asset){return this.playback?.videos?.[asset.src]?.src||this.resolve(asset.src);}
+ videoSource(asset){return this.playback?.videos?.[asset.src]?.src||(this.playback?asset.src:this.resolve(asset.src));}
  loadAudio(audio,src){
   audio.dataset.source=src;
-  audio.src=src;
+  audio.src=this.playback?preparedUrl(src):src;
   audio.load();
  }
  releaseAudio(audio){audio.pause();audio.removeAttribute('src');audio.load();}
@@ -60,7 +59,7 @@ export class DragonMedia {
 
  preload(id){
   const asset=this.assets[id];if(!asset)return null;const src=this.resolve(asset.type==='video'?asset.poster:asset.src);
-  if(!this.images.has(src)){const image=new Image();image.alt='';image.decoding='async';image.loading='eager';image.src=src;image.addEventListener('error',()=>{this.images.delete(src);});this.images.set(src,image);image.decode().catch(()=>{});}
+  if(!this.images.has(src)){const image=new Image();image.alt='';image.decoding='async';image.loading='eager';image.src=src;image.addEventListener('error',()=>{this.images.delete(src);});this.images.set(src,image);if(this.images.size>5)this.images.delete(this.images.keys().next().value);image.decode().catch(()=>{});}
   return this.images.get(src);
  }
  setScene(scene,time=0){if(this.scene===scene)return;this.stop();this.clearEffects();this.scene=scene;this.visualRevision=(this.visualRevision||0)+1;this.sceneKey=scene.id;this.targetTime=time;this.failed=false;this.failure='';this.voiceReady=false;const original=this.voiceSpec(scene).src;
@@ -89,7 +88,9 @@ export class DragonMedia {
   const shot=activeShot(scene,time);
   if(shot){
    const key=scene.id+':'+scene.shots.indexOf(shot)+':'+this.reduced;
-   if(key!==this.shotKey){this.shotKey=key;this.showShot(shot,playing);}
+   if(key!==this.shotKey){this.shotKey=key;this.showShot(shot,playing);
+    const next=scene.shots[scene.shots.indexOf(shot)+1];if(next&&this.playback)this.preload(next.asset);
+   }
   }
   const video=this.video;
   // On a slow connection keep narration on the displayed frame until video can resume.
@@ -149,7 +150,7 @@ export class DragonMedia {
   }
   this.cancelVisual();const old=this.host.querySelector('.dragon-frame');this.releaseVideo();
   let element;
-  const path=asset.poster||asset.src,preview=previews[path],key=this.shotKey;
+  const path=asset.poster||asset.src,preview=this.playback&&isPrepared(path)?null:previews[path],key=this.shotKey;
   if(asset.type==='video'&&!this.reduced){
    element=document.createElement('video');element.defaultMuted=true;element.muted=true;element.playsInline=true;element.preload='auto';
    element.loop=!!shot.loop&&shot.in===0&&Math.abs(shot.out-asset.duration)<.1;
@@ -164,7 +165,7 @@ export class DragonMedia {
     if(this.video!==element||!element.hasAttribute('src')||!element.error)return;
     if(source!==original){source=original;this.videoNeedsSeek=true;element.src=original;}else this.fallbackVideo();
    });
-   element.src=source;
+   element.src=this.playback?preparedUrl(source):source;
   }else{
    const full=this.preload(shot.asset);
    if(full.complete&&full.naturalWidth||!preview)element=full;

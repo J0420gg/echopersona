@@ -1,3 +1,4 @@
+import {preparedUrl} from './preload.js';
 import {loadStoryProjects} from './playback.js?v=visitor-fast-1';
 import './viewport.js';
 import {showEntryGate} from './entry.js?v=20261027-scene-clock';
@@ -17,7 +18,7 @@ let language = languageAtEntry;
 let activeStory,guide,storyControls,musicCredits,lastTime=0,lastPaint=0,lastScreen='',lastScene=-1,lastLang='',lastPause=null;
 const player=new Proxy({}, {get:(_,key)=>{const value=activeStory.player[key];return typeof value==='function'?value.bind(activeStory.player):value;},set:(_,key,value)=>{activeStory.player[key]=value;return true;}});
 const fittedPages=new Map();
-const stories=Object.fromEntries(projects.map(project=>[project.id,createDragonStory(project,{getLanguage:()=>language,onRender:()=>render(true),onNavigate:path=>guide.navigate(path),getPages,preview:editorPreview,playback:playback[project.id],resolve:src=>previewURLs[src]||src})]));
+const stories=Object.fromEntries(projects.map(project=>[project.id,createDragonStory(project,{getLanguage:()=>language,onRender:()=>render(true),onNavigate:path=>guide.navigate(path),getPages,preview:editorPreview,playback:playback[project.id],resolve:src=>editorPreview?(previewURLs[src]||src):preparedUrl(src)})]));
 activeStory=stories.hongwu;
 function announce(text){$('status').textContent=text;}
 function publishPreview(force=false){

@@ -11,7 +11,7 @@ h1:focus,h2:focus{outline:none}
 .guide-host h1{font-size:36px;line-height:1.3;letter-spacing:.08em;margin:0}
 .guide-host .primary{background:#302b2399;border-color:#bca17c70;min-height:54px;height:auto;padding:14px 18px;gap:12px;font-size:14px;letter-spacing:.02em;text-align:left}
 .guide-host .primary:hover{background:#494033}
-.home-content{position:relative;min-height:100%;padding:calc(112px + var(--safe-top)) 30px calc(28px + var(--safe-bottom));display:flex;flex-direction:column;background:linear-gradient(180deg,#141b17c9,#181b16f0 80%),url('assets/home-scene.webp') 50% 40%/cover}
+.home-content{position:relative;min-height:100%;padding:calc(112px + var(--safe-top)) 30px calc(28px + var(--safe-bottom));display:flex;flex-direction:column;background:linear-gradient(180deg,#141b17c9,#181b16f0 80%),var(--guide-home-scene, url('assets/home-scene.webp')) 50% 40%/cover}
 .home-content .eyebrow{margin-bottom:14px}.home-content h1{font-size:38px}
 .gallery-choices{margin:42px 0 28px;border-top:1px solid #d0b48a42}
 .gallery-choice{width:100%;display:flex;gap:20px;padding:30px 0;text-align:left;border:0;border-bottom:1px solid #d0b48a42;background:none;align-items:flex-start}
@@ -23,7 +23,7 @@ h1:focus,h2:focus{outline:none}
 .home-foot{margin-top:auto;margin-bottom:0;color:#b8ac98;font-size:12px;letter-spacing:.12em}.home-foot span{margin:0 12px}
 .home-footer{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:12px}.home-footer .home-foot{margin-top:0}.music-credit-link{padding:8px 0;border:0;background:transparent;color:#b8ac98;font:inherit;font-size:12px;white-space:nowrap;text-decoration:underline;text-underline-offset:4px}.music-credit-link:focus-visible{outline:1px solid #c6a775;outline-offset:4px}.music-credits .review-text a{color:#ddc49c;text-underline-offset:4px}
 .app[data-screen=home] .guide-host,.app[data-screen=pending] .guide-host,.app[data-screen=closed] .guide-host{overflow-y:auto}
-.wall-background{position:absolute;inset:0;background:url('assets/gallery-wall.webp') left center/cover no-repeat;pointer-events:none}
+.wall-background{position:absolute;inset:0;background:var(--guide-gallery-wall, url('assets/gallery-wall.webp')) left center/cover no-repeat;pointer-events:none}
 .wall-background:after{content:"";position:absolute;inset:0;background:linear-gradient(#16130f9c,transparent 35%,transparent 88%,#16130f66)}
 .gallery-heading{position:absolute;left:24px;right:24px;top:calc(80px + var(--safe-top));text-shadow:0 1px 7px #16120d66}
 .gallery-heading .eyebrow{margin:0 0 9px}.gallery-heading h1{font-size:32px}.gallery-description{font-size:14px;line-height:1.65;max-width:360px;margin:10px 0 12px;color:#e0d6c4}

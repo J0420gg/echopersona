@@ -11,3 +11,14 @@
 .entry-note{font-size:13px;line-height:1.8;color:#bab8a9;margin:24px 0 32px}
 .entry-enter{width:100%;min-height:48px;display:flex;align-items:center;justify-content:space-between;padding:12px 16px;border:1px solid #bca17c80;background:#bca17c14;border-radius:4px;color:#f0e2ca;font-size:14px;font-weight:400}
 .entry-enter:hover{background:#bca17c24}.entry-gate button:focus-visible{outline:2px solid #d1b78b;outline-offset:4px}
+
+.entry-gate{overflow-y:auto}
+.guide-load{margin:0 0 18px;font:13px/1.5 system-ui,sans-serif;color:#ddd3bf}
+.guide-load p{margin:0 0 6px}
+.guide-load progress{appearance:none;width:100%;height:5px;border:0;border-radius:3px;background:#465047;color:#c5ac83;display:block;margin:8px 0}
+.guide-load progress::-webkit-progress-bar{background:#465047;border-radius:3px}
+.guide-load progress::-webkit-progress-value{background:#c5ac83;border-radius:3px}
+.guide-load progress::-moz-progress-bar{background:#c5ac83}
+.entry-enter:disabled{opacity:.5}
+.guide-load small{font-variant-numeric:tabular-nums}
+#guide-load-retry{background:transparent;color:inherit;border:1px solid #bca17c80;border-radius:4px;min-height:44px;padding:6px 12px;margin-top:12px}

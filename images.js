@@ -1,10 +1,11 @@
+import {preparedUrl} from './preload.js';
 // Share decoded image promises across guide warming and the story renderer.
 const images=new Map();
 export function loadImage(url,priority='auto'){
  if(!images.has(url))images.set(url,new Promise((resolve,reject)=>{
   const image=new Image();image.decoding='async';image.fetchPriority=priority;
   image.onload=async()=>{try{await image.decode()}catch{}resolve(image)};
-  image.onerror=()=>{images.delete(url);reject(new Error('Image unavailable'))};image.src=url;
+  image.onerror=()=>{images.delete(url);reject(new Error('Image unavailable'))};image.src=preparedUrl(url);
  }));
  return images.get(url);
 }

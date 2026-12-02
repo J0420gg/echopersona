@@ -1,3 +1,4 @@
+import {preparedUrl} from './preload.js';
 import {warmImages} from './images.js?v=20261027-scene-clock';
 import {exhibits, guideCopy, rooms} from './catalog.js?v=20261027-scene-clock';
 
@@ -38,7 +39,7 @@ export function createGuide({player, onStoryRoute, onLeaveStory, preview = false
   const t = () => guideCopy[player.lang];
   const backPath = () => route.type==='narrator' ? '/' : route.type==='galleries' ? '/narrator' : ['map','closed'].includes(route.type) ? '/galleries' : route.type==='gallery' ? '/china' : `/china/${route.item?.roomId || '95'}`;
   const storyView = () => ['intro', 'story', 'ending'].includes(route.type);
-  const picture = (item, extra = '') => `<span class="artifact-image ${item.imageStyle} ${extra}"><img src="${extra && item.imageLarge ? item.imageLarge : item.image}" decoding="async" alt="${item.name[player.lang]}" draggable="false"><span class="image-fallback" hidden>${t().photoError}</span></span>`;
+  const picture = (item, extra = '') => `<span class="artifact-image ${item.imageStyle} ${extra}"><img src="${preparedUrl(extra && item.imageLarge ? item.imageLarge : item.image)}" decoding="async" alt="${item.name[player.lang]}" draggable="false"><span class="image-fallback" hidden>${t().photoError}</span></span>`;
 
   function remember() {
     if (route.type === 'gallery') state.scrolls[route.roomId] = host.querySelector('.wall-scroll')?.scrollTop ?? state.scrolls[route.roomId] ?? 0;
