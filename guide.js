@@ -64,7 +64,7 @@ export function createGuide({player, onStoryRoute, onLeaveStory, preview = false
     app.dataset.guide = String(!storyView());
     host.hidden = storyView();
     document.querySelector('.visual').hidden = !storyView();
-    if (!storyView()) warmImages(route.type==='home' ? ['assets/welcome-home-20261020.png','assets/welcome-narrator-20261020.png'] : route.type==='narrator' ? ['assets/welcome-narrator-20261020.png'] : route.type==='map' ? ['assets/gallery-wall.webp',...exhibits.map(item=>item.image)] : []);
+    if (!storyView()) warmImages(route.type==='home' ? ['assets/welcome-home-20261020.webp','assets/welcome-narrator-20261020.webp'] : route.type==='narrator' ? ['assets/welcome-narrator-20261020.webp'] : route.type==='map' ? ['assets/gallery-wall.webp',...exhibits.map(item=>item.image)] : []);
     if (storyView()) onStoryRoute(route, restart ? null : storage.read('guide-story-'+route.item.id, route.item.id==='hongwu'?storage.read('guide-story',null):null));
     render(false);
     const heading = storyView() ? document.querySelector(route.type === 'intro' ? '#intro-title' : route.type === 'ending' ? '#end-title' : '#pause') : host.querySelector('h1');

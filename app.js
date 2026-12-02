@@ -1,21 +1,22 @@
-import {loadStoryProjects} from './playback.js?v=20261027-scene-clock';
+import {loadStoryProjects} from './playback.js?v=visitor-fast-1';
 import './viewport.js';
 import {showEntryGate} from './entry.js?v=20261027-scene-clock';
-import {createDragonStory} from './dragon-story.js?v=20261027-scene-clock';
+import {createDragonStory} from './dragon-story.js?v=visitor-fast-1';
 import {validateProject} from './dragon-timeline.js?v=20261027-scene-clock';
 import {createStoryControls} from './story-controls.js?v=20261027-scene-clock';
-import {createGuide} from './guide.js?v=20261027-scene-clock';
+import {createGuide} from './guide.js?v=visitor-fast-1';
 import {createMusicCredits} from './music-credits.js?v=20261027-scene-clock';
 const $=id=>document.getElementById(id);
 const editorPreview=new URLSearchParams(location.search).has('editorPreview')&&window.parent!==window;
 const previewStory=new URLSearchParams(location.search).get('story')==='hongwu'?'hongwu':'dragon';
 const previewSession=new URLSearchParams(location.search).get('previewSession')||'';
 let previewRevision=0,previewCommand=0,previewTarget=null,lastPreviewKey='',lastPreviewPost=0,previewURLs={};
-let language=await showEntryGate(editorPreview);
+const entry = showEntryGate(editorPreview);
+const [languageAtEntry, {projects, playback}] = await Promise.all([entry, loadStoryProjects(editorPreview)]);
+let language = languageAtEntry;
 let activeStory,guide,storyControls,musicCredits,lastTime=0,lastPaint=0,lastScreen='',lastScene=-1,lastLang='',lastPause=null;
 const player=new Proxy({}, {get:(_,key)=>{const value=activeStory.player[key];return typeof value==='function'?value.bind(activeStory.player):value;},set:(_,key,value)=>{activeStory.player[key]=value;return true;}});
 const fittedPages=new Map();
-const {projects,playback}=await loadStoryProjects(editorPreview);
 const stories=Object.fromEntries(projects.map(project=>[project.id,createDragonStory(project,{getLanguage:()=>language,onRender:()=>render(true),onNavigate:path=>guide.navigate(path),getPages,preview:editorPreview,playback:playback[project.id],resolve:src=>previewURLs[src]||src})]));
 activeStory=stories.hongwu;
 function announce(text){$('status').textContent=text;}

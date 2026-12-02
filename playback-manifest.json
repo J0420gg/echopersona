@@ -2,7 +2,7 @@
   "version": 1,
   "stories": {
     "hongwu": {
-      "projectSha256": "a8de4580b803669b2ea094db62a94e5f1182bd80ef0d5f2f981c8b2794b422ec",
+      "projectSha256": "ddb31825746a9df8a659d7ff32427ce7b6819a60b137a7bf3d7de65b20484487",
       "scenes": {
         "s1": {
           "src": "assets/playback/hongwu-s1-75aea0f4e3a3.mp3",

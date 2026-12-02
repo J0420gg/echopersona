@@ -1,6 +1,6 @@
 import {copy as hongwuCopy} from './story.js?v=20261027-scene-clock';
 import {DragonTimeline,activeShot,activeCue,normalizeProject} from './dragon-timeline.js?v=20261027-scene-clock';
-import {DragonMedia} from './dragon-media.js?v=20261027-scene-clock';
+import {DragonMedia} from './dragon-media.js?v=visitor-fast-1';
 const $=id=>document.getElementById(id);
 const dragonWords={zh:{title:'明代龙纹琉璃屋脊构件组',note:'全四幕 一枚回忆碎片',start:'听她讲述',pause:'暂停',resume:'继续',skip:'跳过本幕',replay:'重新聆听',end:'故事结束',volume:'音量',memory:'掉落回忆碎片 · 她想起南京的琉璃',next:'继续主线故事',choose:'她停了一会儿。你可以跟随这枚回忆，也可以继续听下去。',boundary:'在这里停留片刻，再继续她的故事。',stay:'陪她再看一会儿',facts:'查看文物史实',home:'结束这一段故事',close:'关闭',art:'历史场景艺术复原',audioError:'配音暂时无法播放。可以重试，或继续阅读字幕。',visualError:'画面暂时无法载入，讲述与字幕仍可继续。',retry:'重试',read:'仅字幕阅读',reading:'字幕阅读模式',loading:'正在准备声音…'},en:{title:'Ming Glazed Roof-Ridge Tiles with Dragons',note:'Four scenes · One memory fragment',start:'Listen to her story',pause:'Pause',resume:'Resume',skip:'Skip scene',replay:'Listen again',end:'End of this story',volume:'Volume',memory:'A fallen memory · Nanjing',next:'Continue the story',choose:'She pauses. Follow this memory, or stay with the main story.',boundary:'Stay a moment, then continue her story.',stay:'Stay with her a little longer',facts:'Explore the object’s history',home:'End this story',close:'Close',art:'Artistic reconstruction of a historical scene',audioError:'Narration could not play. Retry, or continue with captions.',visualError:'The image could not load. Narration and captions can continue.',retry:'Retry',read:'Read without narration',reading:'Caption reading mode',loading:'Preparing audio…'}};
 export function createDragonStory(project,{getLanguage,onRender,onNavigate,getPages,preview=false,playback=null,resolve=src=>src}){
@@ -56,7 +56,7 @@ export function createDragonStory(project,{getLanguage,onRender,onNavigate,getPa
    ending.innerHTML=`<button class="primary" data-action="stay">${t.stay}</button><button class="primary" data-action="facts">${t.facts}</button>`;
    if(!error.hidden)renderError();
   }
-  if(screen==='intro'){media.prefetchScene(player.project.scenes[0]);media.stop();if(media.shotKey!=='intro'||!stage.querySelector('.dragon-frame')){media.showShot(player.project.intro,false);media.shotKey='intro';}return;}
+  if(screen==='intro'){media.stop();if(media.shotKey!=='intro'||!stage.querySelector('.dragon-frame')){media.showShot(player.project.intro,false);media.shotKey='intro';}return;}
   if(lastScene!==player.scene){const transition=media.allowSceneTransition||(lastScene>=0&&inStory);lastScene=player.scene;media.scene=null;media.setScene(scene,player.time);media.seek(player.time);media.allowSceneTransition=transition;}
   if(isHongwu&&screen==='ending'){media.cancelVisual();media.shotKey='';}
   media.update(scene,screen==='ending'?(staying?player.time:0):player.time,inStory&&!player.paused,player.reading);
@@ -69,7 +69,6 @@ export function createDragonStory(project,{getLanguage,onRender,onNavigate,getPa
    if(player.time>=len-.04||media.voice.ended)player.time+=delta/1000;
    else if(!media.voice.paused&&media.voice.readyState>=3)player.time=Math.max(0,media.voice.currentTime-media.voiceStart(scene));
   }
-  if(media.playback&&media.voiceReady&&player.time>1){media.prefetchVisual(scene,player.time);const next=player.nextIndex();if(next>=0)media.prefetchScene(player.project.scenes[next]);}
   if(player.time>=scene.duration){player.time=scene.duration;if(preview){player.pause();player.boundary=false;}else player.finish();}
  }
  return {player,media,render,tick,seek,jump,toggle,retry,
